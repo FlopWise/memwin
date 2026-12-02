@@ -1,0 +1,88 @@
+{
+ "pass": false,
+ "sets": {
+  "uq_uni_1000": {
+   "pass": false,
+   "APD_ref": 0.787130517578125,
+   "APD_new": 0.7603010131835937,
+   "dAPD": -0.026829504394531356,
+   "same_sequences": true,
+   "count_mismatch": [],
+   "max_abs_dAPD_seq": 0.375274169921875,
+   "seq_over_tol": {
+    "Apartment_release_multiskeleton_party_seq127_71292": -0.03579028320312494,
+    "Apartment_release_multiuser_cook_seq116_M1292": -0.375274169921875,
+    "Apartment_release_multiuser_cook_seq150_M1292": 0.016274414062499964,
+    "Apartment_release_multiuser_party_seq135_M1292": -0.028545898437499884,
+    "Apartment_release_multiuser_party_seq149_M1292": -0.12320971679687498
+   },
+   "nonfinite": 0,
+   "sec_ref": 3.227941632270813,
+   "sec_new": 13.549589776992798,
+   "mem_ref": 18.49975872039795,
+   "mem_new": 18.243537425994873
+  },
+  "uq_win_2000": {
+   "pass": false,
+   "APD_ref": 0.7397903625488281,
+   "APD_new": 0.7457919677734373,
+   "dAPD": 0.00600160522460913,
+   "same_sequences": true,
+   "count_mismatch": [],
+   "max_abs_dAPD_seq": 0.15861047363281244,
+   "seq_over_tol": {
+    "Apartment_release_multiuser_cook_seq116_M1292": 0.15861047363281244,
+    "Apartment_release_multiuser_cook_seq141_M1292": -0.03316772460937489,
+    "Apartment_release_multiuser_meal_seq135_M1292": -0.011007446289062583,
+    "Apartment_release_multiuser_party_seq149_M1292": 0.01070983886718746,
+    "Lite_release_recognition_WoodenFork_seq030_61283": -0.014638793945312534
+   },
+   "nonfinite": 0,
+   "sec_ref": 99.49324916601181,
+   "sec_new": 420.756535756588,
+   "mem_ref": 15.065165996551514,
+   "mem_new": 14.993351459503174
+  },
+  "od_uni_1000": {
+   "pass": true,
+   "APD_ref": 0.6208668823242187,
+   "APD_new": 0.6190678100585937,
+   "dAPD": -0.0017990722656250346,
+   "same_sequences": true,
+   "count_mismatch": [],
+   "max_abs_dAPD_seq": 0.04237597656249992,
+   "seq_over_tol": {
+    "Apartment_release_multiskeleton_party_seq127_71292": -0.04237597656249992,
+    "Apartment_release_multiuser_cook_seq116_M1292": -0.011055908203124964,
+    "Apartment_release_multiuser_cook_seq150_M1292": 0.014254394531250103,
+    "Apartment_release_multiuser_meal_seq135_M1292": 0.015646728515624986
+   },
+   "nonfinite": 0,
+   "sec_ref": 1.2801186084747314,
+   "sec_new": 3.394922435283661,
+   "mem_ref": 7.5529327392578125,
+   "mem_new": 7.448424339294434
+  },
+  "od_win_2000": {
+   "pass": false,
+   "APD_ref": 0.41530474853515625,
+   "APD_new": 0.42013408203124997,
+   "dAPD": 0.004829333496093713,
+   "same_sequences": true,
+   "count_mismatch": [],
+   "max_abs_dAPD_seq": 0.03607495117187501,
+   "seq_over_tol": {
+    "Apartment_release_multiuser_cook_seq116_M1292": 0.021569580078124984,
+    "Apartment_release_multiuser_cook_seq141_M1292": -0.01579809570312507,
+    "Apartment_release_multiuser_cook_seq150_M1292": 0.017881713867187454,
+    "Apartment_release_multiuser_meal_seq138_M1292": 0.023132812500000016,
+    "Apartment_release_multiuser_party_seq135_M1292": 0.03607495117187501
+   },
+   "nonfinite": 0,
+   "sec_ref": 68.07388356924056,
+   "sec_new": 181.80466628074646,
+   "mem_ref": 7.55157470703125,
+   "mem_new": 7.447447776794434
+  }
+ }
+}

@@ -1,0 +1,65 @@
+{
+ "pass": true,
+ "sets": {
+  "uq_uni": {
+   "pass": true,
+   "APD_ref": 0.8318670247395834,
+   "APD_new": 0.8318189900716145,
+   "dAPD": -4.803466796887701e-05,
+   "same_sequences": true,
+   "count_mismatch": [],
+   "max_abs_dAPD_seq": 0.0003637695312499467,
+   "seq_over_tol": {},
+   "nonfinite": 0,
+   "sec_ref": 1.1888609170913695,
+   "sec_new": 5.342848229408264,
+   "mem_ref": 14.754244804382324,
+   "mem_new": 14.572157859802246
+  },
+  "uq_win": {
+   "pass": true,
+   "APD_ref": 0.8200691324869791,
+   "APD_new": 0.820066650390625,
+   "dAPD": -2.4820963541172247e-06,
+   "same_sequences": true,
+   "count_mismatch": [],
+   "max_abs_dAPD_seq": 0.00024088541666666963,
+   "seq_over_tol": {},
+   "nonfinite": 0,
+   "sec_ref": 10.927144014835358,
+   "sec_new": 50.5805481672287,
+   "mem_ref": 12.712212562561035,
+   "mem_new": 12.639336585998535
+  },
+  "od_uni": {
+   "pass": true,
+   "APD_ref": 0.7290635375976562,
+   "APD_new": 0.7290637613932291,
+   "dAPD": 2.2379557296225983e-07,
+   "same_sequences": true,
+   "count_mismatch": [],
+   "max_abs_dAPD_seq": 1.0172526041740682e-05,
+   "seq_over_tol": {},
+   "nonfinite": 0,
+   "sec_ref": 1.4268006801605224,
+   "sec_new": 3.502839148044586,
+   "mem_ref": 7.5529327392578125,
+   "mem_new": 7.448424339294434
+  },
+  "od_win": {
+   "pass": true,
+   "APD_ref": 0.7286885375976563,
+   "APD_new": 0.7286889038085937,
+   "dAPD": 3.662109374635847e-07,
+   "same_sequences": true,
+   "count_mismatch": [],
+   "max_abs_dAPD_seq": 5.2897135416341e-06,
+   "seq_over_tol": {},
+   "nonfinite": 0,
+   "sec_ref": 18.453944945335387,
+   "sec_new": 51.6807138800621,
+   "mem_ref": 7.5519561767578125,
+   "mem_new": 7.447447776794434
+  }
+ }
+}

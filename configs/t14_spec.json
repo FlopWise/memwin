@@ -1,0 +1,146 @@
+{
+ "adt300": {
+  "gt": "data/worldtrack/worldtrack_release/adt_mini",
+  "T": 300,
+  "runs": {
+   "UQ whole": "runs/test/T14_uq_whole/whole",
+   "UQ windows": "runs/test/T14_uq/memwin",
+   "UQ uniform": "runs/test/T14_uq/uniform64",
+   "OD anchor": "runs/test/T14_od_official_adt300/official",
+   "OD windows": "runs/test/T14_od/memwin",
+   "OD uniform": "runs/test/T14_od/uniform32",
+   "P4D chunk": "runs/test/T14_p4d/chunk",
+   "P4D uniform": "runs/test/T14_p4d/uniform48"
+  },
+  "pairs": [
+   [
+    "UQ uniform",
+    "UQ windows"
+   ],
+   [
+    "UQ uniform",
+    "UQ whole"
+   ],
+   [
+    "OD uniform",
+    "OD windows"
+   ],
+   [
+    "OD uniform",
+    "OD anchor"
+   ],
+   [
+    "P4D uniform",
+    "P4D chunk"
+   ]
+  ]
+ },
+ "adtlong1000": {
+  "gt": "data/adt_long/T1000",
+  "T": 1000,
+  "runs": {
+   "UQ whole": "runs/test/T14_uq_whole/whole",
+   "UQ windows": "runs/test/T14_uq/memwin",
+   "UQ uniform": "runs/test/T14_uq/uniform64",
+   "OD anchor": "runs/test/T14_od_official_adtlong1000/official",
+   "OD windows": "runs/test/T14_od/memwin",
+   "OD uniform": "runs/test/T14_od/uniform32",
+   "P4D chunk": "runs/test/T14_p4d/chunk",
+   "P4D uniform": "runs/test/T14_p4d/uniform48"
+  },
+  "pairs": [
+   [
+    "UQ uniform",
+    "UQ windows"
+   ],
+   [
+    "UQ uniform",
+    "UQ whole"
+   ],
+   [
+    "OD uniform",
+    "OD windows"
+   ],
+   [
+    "OD uniform",
+    "OD anchor"
+   ],
+   [
+    "P4D uniform",
+    "P4D chunk"
+   ]
+  ]
+ },
+ "po_test1000": {
+  "gt": "data/po_long/test_T1000",
+  "T": 1000,
+  "runs": {
+   "UQ whole": "runs/test/T14_uq_whole/whole",
+   "UQ windows": "runs/test/T14_uq/memwin",
+   "UQ uniform": "runs/test/T14_uq/uniform64",
+   "OD anchor": "runs/test/T14_od_official_po_test1000/official",
+   "OD windows": "runs/test/T14_od/memwin",
+   "OD uniform": "runs/test/T14_od/uniform32",
+   "P4D chunk": "runs/test/T14_p4d/chunk",
+   "P4D uniform": "runs/test/T14_p4d/uniform48"
+  },
+  "pairs": [
+   [
+    "UQ uniform",
+    "UQ windows"
+   ],
+   [
+    "UQ uniform",
+    "UQ whole"
+   ],
+   [
+    "OD uniform",
+    "OD windows"
+   ],
+   [
+    "OD uniform",
+    "OD anchor"
+   ],
+   [
+    "P4D uniform",
+    "P4D chunk"
+   ]
+  ]
+ },
+ "drlate600": {
+  "gt": "data/dr_long/test_late_T600",
+  "T": 600,
+  "runs": {
+   "UQ whole": "runs/test/T14_uq_whole/whole",
+   "UQ windows": "runs/test/T14_uq/memwin",
+   "UQ uniform": "runs/test/T14_uq/uniform64",
+   "OD anchor": "runs/test/T14_od_official_drlate600/official",
+   "OD windows": "runs/test/T14_od/memwin",
+   "OD uniform": "runs/test/T14_od/uniform32",
+   "P4D chunk": "runs/test/T14_p4d/chunk",
+   "P4D uniform": "runs/test/T14_p4d/uniform48"
+  },
+  "pairs": [
+   [
+    "UQ uniform",
+    "UQ windows"
+   ],
+   [
+    "UQ uniform",
+    "UQ whole"
+   ],
+   [
+    "OD uniform",
+    "OD windows"
+   ],
+   [
+    "OD uniform",
+    "OD anchor"
+   ],
+   [
+    "P4D uniform",
+    "P4D chunk"
+   ]
+  ]
+ }
+}

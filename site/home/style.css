@@ -1,0 +1,52 @@
+*, *::before, *::after { box-sizing: border-box; }
+html { scroll-behavior: smooth; }
+body { margin: 0; background: var(--bg); color: var(--fg); font: 16px/1.6 var(--font); }
+a { color: var(--acc); }
+img, svg { max-width: 100%; height: auto; }
+.wrap { max-width: var(--max); margin: 0 auto; padding: 0 var(--s-6); }
+.skip { position: absolute; left: -999px; } .skip:focus { left: var(--s-5); top: var(--s-5); background: var(--card); padding: var(--s-3); }
+:focus-visible { outline: 2px solid var(--acc); outline-offset: 2px; }
+header.top { border-bottom: 1px solid var(--line); position: sticky; top: 0; background: var(--bg); z-index: 2; }
+header.top .wrap { display: flex; align-items: center; justify-content: space-between; gap: var(--s-5); padding-top: var(--s-4); padding-bottom: var(--s-4); flex-wrap: wrap; }
+header.top nav { display: flex; gap: var(--s-5); flex-wrap: wrap; font-size: 14px; }
+header.top nav a { color: var(--fg); text-decoration: none; }
+.brand { font-weight: 700; color: var(--fg); text-decoration: none; }
+.hero { padding: var(--s-9) 0 var(--s-8); }
+.eyebrow { color: var(--muted); font-size: 14px; letter-spacing: .04em; text-transform: uppercase; margin: 0 0 var(--s-4); }
+h1 { font-size: clamp(28px, 4.4vw, 44px); line-height: 1.15; margin: 0 0 var(--s-5); max-width: 22ch; letter-spacing: -.01em; }
+h2 { font-size: clamp(22px, 2.8vw, 30px); line-height: 1.25; margin: 0 0 var(--s-5); }
+.lead { font-size: 18px; color: var(--muted); max-width: 64ch; margin: 0 0 var(--s-6); }
+.btns { display: flex; gap: var(--s-4); flex-wrap: wrap; margin-bottom: var(--s-8); }
+.btn { display: inline-block; padding: var(--s-3) var(--s-6); border-radius: 999px; border: 1px solid var(--acc); text-decoration: none; font-weight: 600; }
+.btn.primary { background: var(--acc); color: #fff; }
+.btn.ghost { color: var(--acc); }
+.pillars { display: grid; grid-template-columns: repeat(3, 1fr); gap: var(--s-5); }
+.pillar { background: var(--card); border: 1px solid var(--line); border-radius: var(--r); padding: var(--s-6); }
+.pillar .num { font-size: 32px; font-weight: 700; color: var(--acc); line-height: 1.1; }
+.pillar p { margin: var(--s-3) 0 0; color: var(--muted); font-size: 15px; }
+section { padding: var(--s-8) 0; border-top: 1px solid var(--line); }
+section .lead { margin-bottom: var(--s-6); }
+.two { display: grid; grid-template-columns: 1.1fr 1fr; gap: var(--s-7); align-items: center; }
+.card { background: var(--card); border: 1px solid var(--line); border-radius: var(--r); padding: var(--s-6); }
+.term { background: var(--code-bg); color: var(--code-fg); border-radius: var(--r); padding: var(--s-7) var(--s-5) var(--s-5); font: 14px/1.7 var(--mono); overflow-x: auto; position: relative; }
+.term .c { color: #8ca0b8; }
+.copy { position: absolute; top: var(--s-3); right: var(--s-3); font: 12px var(--font); background: transparent; color: #cfd6e0; border: 1px solid #3c4452; border-radius: 6px; padding: 2px 8px; cursor: pointer; }
+.tablewrap { overflow-x: auto; border: 1px solid var(--line); border-radius: var(--r); background: var(--card); }
+table { border-collapse: collapse; width: 100%; font-size: 14px; }
+th, td { padding: var(--s-3) var(--s-4); text-align: right; border-bottom: 1px solid var(--line); white-space: nowrap; font-variant-numeric: tabular-nums; }
+th:first-child, th:nth-child(2), td:nth-child(2) { text-align: left; }
+thead th { font-weight: 600; color: var(--muted); }
+tr.mw td, tr.mw th { background: var(--mw); }
+caption, .note { color: var(--muted); font-size: 14px; margin-top: var(--s-4); }
+ol.findings { padding-left: var(--s-6); }
+ol.findings li { margin-bottom: var(--s-4); }
+figure { margin: 0; }
+figcaption { color: var(--muted); font-size: 14px; margin-top: var(--s-3); }
+footer { border-top: 1px solid var(--line); padding: var(--s-7) 0; color: var(--muted); font-size: 14px; }
+footer .wrap { display: flex; justify-content: space-between; gap: var(--s-5); flex-wrap: wrap; }
+@media (max-width: 760px) {
+  .pillars { grid-template-columns: 1fr; }
+  .two { grid-template-columns: 1fr; }
+  .hero { padding-top: var(--s-7); }
+}
+@media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }

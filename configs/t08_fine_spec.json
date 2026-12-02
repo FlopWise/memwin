@@ -1,0 +1,26 @@
+{
+ "adtlong1000": {
+  "gt": "data/adt_long/T1000",
+  "T": 1000,
+  "runs": {
+   "UQ windows": "runs/test/T08_uq/uq_memwin",
+   "UQ uniform-64": "runs/test/T08_uq/uq_uniform64",
+   "OD anchor clip": "runs/test/T08_od_official/od_official",
+   "OD windows": "runs/test/T08_od/od_memwin",
+   "OD uniform-32": "runs/test/T08_od/od_uniform32",
+   "Point4D": "runs/test/T08_point4d/point4d"
+  }
+ },
+ "adtlong2000": {
+  "gt": "data/adt_long/T2000",
+  "T": 2000,
+  "runs": {
+   "UQ windows": "runs/test/T08_uq/uq_memwin",
+   "UQ uniform-64": "runs/test/T08_uq/uq_uniform64",
+   "OD anchor clip": "runs/test/T08_od_official/od_official",
+   "OD windows": "runs/test/T08_od/od_memwin",
+   "OD uniform-32": "runs/test/T08_od/od_uniform32",
+   "Point4D": "runs/test/T08_point4d/point4d"
+  }
+ }
+}

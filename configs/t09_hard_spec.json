@@ -1,0 +1,53 @@
+{
+ "po_test500": {
+  "gt": "data/po_long/test_T500",
+  "T": 500,
+  "runs": {
+   "UQ uniform": "runs/test/T05_uq_uniform64",
+   "UQ windows": "runs/test/T01_uq_memwin",
+   "UQ whole": "runs/test/T01_uq_whole",
+   "OD uniform": "runs/test/T03_od_uniform32",
+   "OD windows": "runs/test/T01_od_memwin",
+   "OD anchor": "runs/test/T01_od_official",
+   "P4D chunk-and-chain": "runs/test/T01_point4d"
+  }
+ },
+ "po_test1000": {
+  "gt": "data/po_long/test_T1000",
+  "T": 1000,
+  "runs": {
+   "UQ uniform": "runs/test/T05_uq_uniform64",
+   "UQ windows": "runs/test/T01_uq_memwin",
+   "UQ whole": "runs/test/T01_uq_whole",
+   "OD uniform": "runs/test/T03_od_uniform32",
+   "OD windows": "runs/test/T01_od_memwin",
+   "OD anchor": "runs/test/T01_od_official",
+   "P4D chunk-and-chain": "runs/test/T01_point4d"
+  }
+ },
+ "po_test2000": {
+  "gt": "data/po_long/test_T2000",
+  "T": 2000,
+  "runs": {
+   "UQ uniform": "runs/test/T05_uq_uniform64",
+   "UQ windows": "runs/test/T02_uq_memwin",
+   "OD uniform": "runs/test/T03_od_uniform32",
+   "OD windows": "runs/test/T02_od_memwin",
+   "OD anchor": "runs/test/T02_od_official",
+   "P4D chunk-and-chain": "runs/test/T02_point4d"
+  }
+ },
+ "drlate600": {
+  "gt": "data/dr_long/test_late_T600",
+  "T": 600,
+  "runs": {
+   "UQ uniform": "runs/test/T04_uq/uniform64",
+   "UQ windows": "runs/test/T04_uq/memwin",
+   "UQ whole": "runs/test/T04_uq/whole",
+   "OD uniform": "runs/test/T04_od/uniform32",
+   "OD windows": "runs/test/T04_od/memwin",
+   "OD anchor": "runs/test/T04_od/official",
+   "P4D chunk-and-chain": "runs/test/T04_uq/point4d"
+  }
+ }
+}

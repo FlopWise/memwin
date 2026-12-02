@@ -1,0 +1,658 @@
+{
+ "sets": [
+  {
+   "key": "po_test500",
+   "label": "PO-500"
+  },
+  {
+   "key": "po_test1000",
+   "label": "PO-1000"
+  },
+  {
+   "key": "po_test2000",
+   "label": "PO-2000"
+  },
+  {
+   "key": "dr_test300",
+   "label": "DR-300"
+  },
+  {
+   "key": "adt300",
+   "label": "ADT-300"
+  },
+  {
+   "key": "pstudio150",
+   "label": "PStudio-150"
+  },
+  {
+   "key": "drlate600",
+   "label": "DR-late-600*"
+  },
+  {
+   "key": "adtlong1000",
+   "label": "ADT-long-1000*"
+  },
+  {
+   "key": "adtlong2000",
+   "label": "ADT-long-2000*"
+  },
+  {
+   "key": "hot3d500",
+   "label": "HOT3D-500"
+  },
+  {
+   "key": "hot3d1000",
+   "label": "HOT3D-1000"
+  }
+ ],
+ "rows": [
+  {
+   "model": "UQ",
+   "strategy": "Whole clip",
+   "memwin": false,
+   "online": false,
+   "apd": {
+    "po_test500": 0.71,
+    "po_test1000": 0.674,
+    "po_test2000": null,
+    "dr_test300": 0.8371,
+    "adt300": 0.7441,
+    "pstudio150": 0.8514,
+    "drlate600": 0.8276,
+    "adtlong1000": null,
+    "adtlong2000": null,
+    "hot3d500": null,
+    "hot3d1000": null
+   },
+   "status": {
+    "po_test500": "ok",
+    "po_test1000": "ok",
+    "po_test2000": "oom",
+    "dr_test300": "ok",
+    "adt300": "ok",
+    "pstudio150": "ok",
+    "drlate600": "ok",
+    "adtlong1000": "not_run_memory",
+    "adtlong2000": "not_run_memory",
+    "hot3d500": "not_exported",
+    "hot3d1000": "not_exported"
+   },
+   "po1000_seconds": 163.7,
+   "po1000_peak_gib": 95.0
+  },
+  {
+   "model": "UQ",
+   "strategy": "MemWin (ours)",
+   "memwin": true,
+   "online": true,
+   "apd": {
+    "po_test500": 0.707,
+    "po_test1000": 0.7016,
+    "po_test2000": 0.7988,
+    "dr_test300": 0.8266,
+    "adt300": 0.7146,
+    "pstudio150": 0.8474,
+    "drlate600": 0.8201,
+    "adtlong1000": 0.7567,
+    "adtlong2000": 0.7398,
+    "hot3d500": null,
+    "hot3d1000": null
+   },
+   "status": {
+    "po_test500": "ok",
+    "po_test1000": "ok",
+    "po_test2000": "ok",
+    "dr_test300": "ok",
+    "adt300": "ok",
+    "pstudio150": "ok",
+    "drlate600": "ok",
+    "adtlong1000": "ok",
+    "adtlong2000": "ok",
+    "hot3d500": "not_exported",
+    "hot3d1000": "not_exported"
+   },
+   "po1000_seconds": 18.6,
+   "po1000_peak_gib": 12.7
+  },
+  {
+   "model": "UQ",
+   "strategy": "Uniform-64 + interp.",
+   "memwin": false,
+   "online": false,
+   "apd": {
+    "po_test500": 0.7142,
+    "po_test1000": 0.6988,
+    "po_test2000": 0.792,
+    "dr_test300": 0.8381,
+    "adt300": 0.7462,
+    "pstudio150": 0.8564,
+    "drlate600": 0.8319,
+    "adtlong1000": 0.7871,
+    "adtlong2000": 0.7759,
+    "hot3d500": null,
+    "hot3d1000": null
+   },
+   "status": {
+    "po_test500": "ok",
+    "po_test1000": "ok",
+    "po_test2000": "ok",
+    "dr_test300": "ok",
+    "adt300": "ok",
+    "pstudio150": "ok",
+    "drlate600": "ok",
+    "adtlong1000": "ok",
+    "adtlong2000": "ok",
+    "hot3d500": "not_exported",
+    "hot3d1000": "not_exported"
+   },
+   "po1000_seconds": 1.2,
+   "po1000_peak_gib": 14.8
+  },
+  {
+   "model": "OD",
+   "strategy": "Anchor clip (official)",
+   "memwin": false,
+   "online": true,
+   "apd": {
+    "po_test500": 0.37,
+    "po_test1000": 0.3238,
+    "po_test2000": 0.3525,
+    "dr_test300": 0.7135,
+    "adt300": 0.3482,
+    "pstudio150": 0.754,
+    "drlate600": 0.6925,
+    "adtlong1000": 0.2971,
+    "adtlong2000": 0.2694,
+    "hot3d500": 0.6482,
+    "hot3d1000": 0.6019
+   },
+   "status": {
+    "po_test500": "ok",
+    "po_test1000": "ok",
+    "po_test2000": "ok",
+    "dr_test300": "ok",
+    "adt300": "ok",
+    "pstudio150": "ok",
+    "drlate600": "ok",
+    "adtlong1000": "ok",
+    "adtlong2000": "ok",
+    "hot3d500": "ok",
+    "hot3d1000": "ok"
+   },
+   "po1000_seconds": 297.3,
+   "po1000_peak_gib": 8.3
+  },
+  {
+   "model": "OD",
+   "strategy": "MemWin (ours)",
+   "memwin": true,
+   "online": true,
+   "apd": {
+    "po_test500": 0.52,
+    "po_test1000": 0.4827,
+    "po_test2000": 0.5362,
+    "dr_test300": 0.7468,
+    "adt300": 0.5303,
+    "pstudio150": 0.783,
+    "drlate600": 0.7287,
+    "adtlong1000": 0.4912,
+    "adtlong2000": 0.4153,
+    "hot3d500": 0.6982,
+    "hot3d1000": 0.6504
+   },
+   "status": {
+    "po_test500": "ok",
+    "po_test1000": "ok",
+    "po_test2000": "ok",
+    "dr_test300": "ok",
+    "adt300": "ok",
+    "pstudio150": "ok",
+    "drlate600": "ok",
+    "adtlong1000": "ok",
+    "adtlong2000": "ok",
+    "hot3d500": "ok",
+    "hot3d1000": "ok"
+   },
+   "po1000_seconds": 54.3,
+   "po1000_peak_gib": 7.6
+  },
+  {
+   "model": "OD",
+   "strategy": "Uniform-32 + interp.",
+   "memwin": false,
+   "online": false,
+   "apd": {
+    "po_test500": 0.535,
+    "po_test1000": 0.495,
+    "po_test2000": 0.4881,
+    "dr_test300": 0.7595,
+    "adt300": 0.5805,
+    "pstudio150": 0.8027,
+    "drlate600": 0.7291,
+    "adtlong1000": 0.6209,
+    "adtlong2000": 0.4949,
+    "hot3d500": null,
+    "hot3d1000": null
+   },
+   "status": {
+    "po_test500": "ok",
+    "po_test1000": "ok",
+    "po_test2000": "ok",
+    "dr_test300": "ok",
+    "adt300": "ok",
+    "pstudio150": "ok",
+    "drlate600": "ok",
+    "adtlong1000": "ok",
+    "adtlong2000": "ok",
+    "hot3d500": "not_exported",
+    "hot3d1000": "not_exported"
+   },
+   "po1000_seconds": 1.4,
+   "po1000_peak_gib": 7.6
+  },
+  {
+   "model": "OD",
+   "strategy": "Uniform-48 + interp.†",
+   "memwin": false,
+   "online": false,
+   "apd": {
+    "po_test500": 0.5376,
+    "po_test1000": 0.5136,
+    "po_test2000": 0.5383,
+    "dr_test300": 0.7569,
+    "adt300": 0.5863,
+    "pstudio150": 0.7939,
+    "drlate600": 0.7267,
+    "adtlong1000": null,
+    "adtlong2000": null,
+    "hot3d500": null,
+    "hot3d1000": null
+   },
+   "status": {
+    "po_test500": "ok",
+    "po_test1000": "ok",
+    "po_test2000": "ok",
+    "dr_test300": "ok",
+    "adt300": "ok",
+    "pstudio150": "ok",
+    "drlate600": "ok",
+    "adtlong1000": "not_run",
+    "adtlong2000": "not_run",
+    "hot3d500": "not_exported",
+    "hot3d1000": "not_exported"
+   },
+   "po1000_seconds": 2.4,
+   "po1000_peak_gib": 7.6
+  },
+  {
+   "model": "4RC",
+   "strategy": "Whole clip",
+   "memwin": false,
+   "online": false,
+   "apd": {
+    "po_test500": 0.6138,
+    "po_test1000": null,
+    "po_test2000": null,
+    "dr_test300": 0.7617,
+    "adt300": 0.6509,
+    "pstudio150": 0.7089,
+    "drlate600": 0.7712,
+    "adtlong1000": null,
+    "adtlong2000": null,
+    "hot3d500": null,
+    "hot3d1000": null
+   },
+   "status": {
+    "po_test500": "ok",
+    "po_test1000": "oom",
+    "po_test2000": "oom",
+    "dr_test300": "ok",
+    "adt300": "ok",
+    "pstudio150": "ok",
+    "drlate600": "ok",
+    "adtlong1000": "oom",
+    "adtlong2000": "oom",
+    "hot3d500": "not_exported",
+    "hot3d1000": "not_exported"
+   },
+   "po1000_seconds": null,
+   "po1000_peak_gib": null
+  },
+  {
+   "model": "4RC",
+   "strategy": "MemWin (ours)",
+   "memwin": true,
+   "online": true,
+   "apd": {
+    "po_test500": 0.6156,
+    "po_test1000": 0.6261,
+    "po_test2000": 0.7326,
+    "dr_test300": 0.7585,
+    "adt300": 0.6453,
+    "pstudio150": 0.6811,
+    "drlate600": 0.7659,
+    "adtlong1000": 0.8036,
+    "adtlong2000": 0.7817,
+    "hot3d500": null,
+    "hot3d1000": null
+   },
+   "status": {
+    "po_test500": "ok",
+    "po_test1000": "ok",
+    "po_test2000": "ok",
+    "dr_test300": "ok",
+    "adt300": "ok",
+    "pstudio150": "ok",
+    "drlate600": "ok",
+    "adtlong1000": "ok",
+    "adtlong2000": "ok",
+    "hot3d500": "not_exported",
+    "hot3d1000": "not_exported"
+   },
+   "po1000_seconds": 148.9,
+   "po1000_peak_gib": 9.3
+  },
+  {
+   "model": "4RC",
+   "strategy": "Uniform-128 + interp.",
+   "memwin": false,
+   "online": false,
+   "apd": {
+    "po_test500": 0.6218,
+    "po_test1000": 0.6216,
+    "po_test2000": 0.7328,
+    "dr_test300": 0.7602,
+    "adt300": 0.6512,
+    "pstudio150": 0.7085,
+    "drlate600": 0.7727,
+    "adtlong1000": 0.8106,
+    "adtlong2000": 0.7889,
+    "hot3d500": null,
+    "hot3d1000": null
+   },
+   "status": {
+    "po_test500": "ok",
+    "po_test1000": "ok",
+    "po_test2000": "ok",
+    "dr_test300": "ok",
+    "adt300": "ok",
+    "pstudio150": "ok",
+    "drlate600": "ok",
+    "adtlong1000": "ok",
+    "adtlong2000": "ok",
+    "hot3d500": "not_exported",
+    "hot3d1000": "not_exported"
+   },
+   "po1000_seconds": 23.8,
+   "po1000_peak_gib": 23.5
+  },
+  {
+   "model": "P4D",
+   "strategy": "Chunk-and-chain (official)",
+   "memwin": false,
+   "online": true,
+   "apd": {
+    "po_test500": 0.4683,
+    "po_test1000": 0.3937,
+    "po_test2000": 0.321,
+    "dr_test300": 0.5823,
+    "adt300": 0.5315,
+    "pstudio150": 0.725,
+    "drlate600": 0.4947,
+    "adtlong1000": 0.1787,
+    "adtlong2000": 0.0914,
+    "hot3d500": 0.67,
+    "hot3d1000": 0.5678
+   },
+   "status": {
+    "po_test500": "ok",
+    "po_test1000": "ok",
+    "po_test2000": "ok",
+    "dr_test300": "ok",
+    "adt300": "ok",
+    "pstudio150": "ok",
+    "drlate600": "ok",
+    "adtlong1000": "ok",
+    "adtlong2000": "ok",
+    "hot3d500": "ok",
+    "hot3d1000": "ok"
+   },
+   "po1000_seconds": 122.2,
+   "po1000_peak_gib": 25.9
+  },
+  {
+   "model": "P4D",
+   "strategy": "MemWin (ours)",
+   "memwin": true,
+   "online": true,
+   "apd": {
+    "po_test500": 0.5173,
+    "po_test1000": 0.5173,
+    "po_test2000": 0.6707,
+    "dr_test300": 0.6398,
+    "adt300": 0.6509,
+    "pstudio150": 0.7362,
+    "drlate600": 0.5565,
+    "adtlong1000": 0.7371,
+    "adtlong2000": 0.7286,
+    "hot3d500": 0.6698,
+    "hot3d1000": 0.6255
+   },
+   "status": {
+    "po_test500": "ok",
+    "po_test1000": "ok",
+    "po_test2000": "ok",
+    "dr_test300": "ok",
+    "adt300": "ok",
+    "pstudio150": "ok",
+    "drlate600": "ok",
+    "adtlong1000": "ok",
+    "adtlong2000": "ok",
+    "hot3d500": "ok",
+    "hot3d1000": "ok"
+   },
+   "po1000_seconds": 149.7,
+   "po1000_peak_gib": 17.9
+  },
+  {
+   "model": "P4D",
+   "strategy": "Uniform-48 + interp.",
+   "memwin": false,
+   "online": false,
+   "apd": {
+    "po_test500": 0.5483,
+    "po_test1000": 0.5343,
+    "po_test2000": 0.7024,
+    "dr_test300": 0.6018,
+    "adt300": 0.6919,
+    "pstudio150": 0.7555,
+    "drlate600": 0.5548,
+    "adtlong1000": null,
+    "adtlong2000": null,
+    "hot3d500": null,
+    "hot3d1000": null
+   },
+   "status": {
+    "po_test500": "ok",
+    "po_test1000": "ok",
+    "po_test2000": "ok",
+    "dr_test300": "ok",
+    "adt300": "ok",
+    "pstudio150": "ok",
+    "drlate600": "ok",
+    "adtlong1000": "not_run",
+    "adtlong2000": "not_run",
+    "hot3d500": "not_exported",
+    "hot3d1000": "not_exported"
+   },
+   "po1000_seconds": 5.3,
+   "po1000_peak_gib": 17.8
+  }
+ ],
+ "pairs": [
+  {
+   "model": "OD",
+   "set": "PO-500",
+   "official": 0.37,
+   "memwin": 0.52,
+   "gain": 0.15
+  },
+  {
+   "model": "OD",
+   "set": "PO-1000",
+   "official": 0.3238,
+   "memwin": 0.4827,
+   "gain": 0.1589
+  },
+  {
+   "model": "OD",
+   "set": "PO-2000",
+   "official": 0.3525,
+   "memwin": 0.5362,
+   "gain": 0.1837
+  },
+  {
+   "model": "OD",
+   "set": "DR-300",
+   "official": 0.7135,
+   "memwin": 0.7468,
+   "gain": 0.0333
+  },
+  {
+   "model": "OD",
+   "set": "ADT-300",
+   "official": 0.3482,
+   "memwin": 0.5303,
+   "gain": 0.1821
+  },
+  {
+   "model": "OD",
+   "set": "PStudio-150",
+   "official": 0.754,
+   "memwin": 0.783,
+   "gain": 0.029
+  },
+  {
+   "model": "OD",
+   "set": "DR-late-600*",
+   "official": 0.6925,
+   "memwin": 0.7287,
+   "gain": 0.0362
+  },
+  {
+   "model": "OD",
+   "set": "ADT-long-1000*",
+   "official": 0.2971,
+   "memwin": 0.4912,
+   "gain": 0.1941
+  },
+  {
+   "model": "OD",
+   "set": "ADT-long-2000*",
+   "official": 0.2694,
+   "memwin": 0.4153,
+   "gain": 0.1459
+  },
+  {
+   "model": "OD",
+   "set": "HOT3D-500",
+   "official": 0.6482,
+   "memwin": 0.6982,
+   "gain": 0.05
+  },
+  {
+   "model": "OD",
+   "set": "HOT3D-1000",
+   "official": 0.6019,
+   "memwin": 0.6504,
+   "gain": 0.0485
+  },
+  {
+   "model": "P4D",
+   "set": "PO-500",
+   "official": 0.4683,
+   "memwin": 0.5173,
+   "gain": 0.049
+  },
+  {
+   "model": "P4D",
+   "set": "PO-1000",
+   "official": 0.3937,
+   "memwin": 0.5173,
+   "gain": 0.1236
+  },
+  {
+   "model": "P4D",
+   "set": "PO-2000",
+   "official": 0.321,
+   "memwin": 0.6707,
+   "gain": 0.3497
+  },
+  {
+   "model": "P4D",
+   "set": "DR-300",
+   "official": 0.5823,
+   "memwin": 0.6398,
+   "gain": 0.0575
+  },
+  {
+   "model": "P4D",
+   "set": "ADT-300",
+   "official": 0.5315,
+   "memwin": 0.6509,
+   "gain": 0.1194
+  },
+  {
+   "model": "P4D",
+   "set": "PStudio-150",
+   "official": 0.725,
+   "memwin": 0.7362,
+   "gain": 0.0112
+  },
+  {
+   "model": "P4D",
+   "set": "DR-late-600*",
+   "official": 0.4947,
+   "memwin": 0.5565,
+   "gain": 0.0618
+  },
+  {
+   "model": "P4D",
+   "set": "ADT-long-1000*",
+   "official": 0.1787,
+   "memwin": 0.7371,
+   "gain": 0.5584
+  },
+  {
+   "model": "P4D",
+   "set": "ADT-long-2000*",
+   "official": 0.0914,
+   "memwin": 0.7286,
+   "gain": 0.6372
+  },
+  {
+   "model": "P4D",
+   "set": "HOT3D-500",
+   "official": 0.67,
+   "memwin": 0.6698,
+   "gain": -0.0002
+  },
+  {
+   "model": "P4D",
+   "set": "HOT3D-1000",
+   "official": 0.5678,
+   "memwin": 0.6255,
+   "gain": 0.0577
+  }
+ ],
+ "pair_summary": {
+  "pairs": 22,
+  "memwin_higher": 21,
+  "max_gain": 0.6372,
+  "min_gain": -0.0002,
+  "lower_pairs": [
+   "P4D HOT3D-500"
+  ]
+ },
+ "source": "results/runs/test (logged metrics_<set>.json); definitions in ff3d/eval/paper_tables.py"
+}

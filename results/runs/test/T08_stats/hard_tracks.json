@@ -1,0 +1,1989 @@
+{
+ "adtlong1000": {
+  "counts": {
+   "Apartment_release_clean_seq137_M1292": {
+    "tracks": 1024,
+    "ge5cm": 0,
+    "ge20cm": 0
+   },
+   "Apartment_release_multiskeleton_party_seq127_71292": {
+    "tracks": 1024,
+    "ge5cm": 0,
+    "ge20cm": 0
+   },
+   "Apartment_release_multiuser_cook_seq116_M1292": {
+    "tracks": 1024,
+    "ge5cm": 0,
+    "ge20cm": 0
+   },
+   "Apartment_release_multiuser_cook_seq118_M1292": {
+    "tracks": 1024,
+    "ge5cm": 0,
+    "ge20cm": 0
+   },
+   "Apartment_release_multiuser_cook_seq141_M1292": {
+    "tracks": 1024,
+    "ge5cm": 0,
+    "ge20cm": 0
+   },
+   "Apartment_release_multiuser_cook_seq150_M1292": {
+    "tracks": 1024,
+    "ge5cm": 0,
+    "ge20cm": 0
+   },
+   "Apartment_release_multiuser_meal_seq135_M1292": {
+    "tracks": 1024,
+    "ge5cm": 0,
+    "ge20cm": 0
+   },
+   "Apartment_release_multiuser_meal_seq138_M1292": {
+    "tracks": 1024,
+    "ge5cm": 7,
+    "ge20cm": 0
+   },
+   "Apartment_release_multiuser_party_seq135_M1292": {
+    "tracks": 1024,
+    "ge5cm": 5,
+    "ge20cm": 0
+   },
+   "Apartment_release_multiuser_party_seq149_M1292": {
+    "tracks": 1024,
+    "ge5cm": 0,
+    "ge20cm": 0
+   },
+   "Apartment_release_recognition_seq133_M1292": {
+    "tracks": 1024,
+    "ge5cm": 0,
+    "ge20cm": 0
+   },
+   "Apartment_release_recognition_seq140_M1292": {
+    "tracks": 1024,
+    "ge5cm": 0,
+    "ge20cm": 0
+   },
+   "Apartment_release_work_seq109_M1292": {
+    "tracks": 1024,
+    "ge5cm": 0,
+    "ge20cm": 0
+   },
+   "Apartment_release_work_skeleton_seq131_M1292": {
+    "tracks": 1024,
+    "ge5cm": 0,
+    "ge20cm": 0
+   },
+   "Lite_release_recognition_BirdHouseToy_seq033_61283": {
+    "tracks": 1024,
+    "ge5cm": 0,
+    "ge20cm": 0
+   },
+   "Lite_release_recognition_BlackCeramicDishSmall_seq031_61283": {
+    "tracks": 1024,
+    "ge5cm": 0,
+    "ge20cm": 0
+   },
+   "Lite_release_recognition_BlackCeramicDishSmall_seq034_61283": {
+    "tracks": 1024,
+    "ge5cm": 0,
+    "ge20cm": 0
+   },
+   "Lite_release_recognition_BookDeepLearning_seq031_61283": {
+    "tracks": 1024,
+    "ge5cm": 0,
+    "ge20cm": 0
+   },
+   "Lite_release_recognition_ChoppingBoard_seq033_61283": {
+    "tracks": 1024,
+    "ge5cm": 0,
+    "ge20cm": 0
+   },
+   "Lite_release_recognition_WoodenFork_seq030_61283": {
+    "tracks": 1024,
+    "ge5cm": 0,
+    "ge20cm": 0
+   }
+  },
+  "summary": {
+   "UQ uniform": {
+    "n_seqs": 20,
+    "apd_all": 0.787130517578125,
+    "apd_hard_ge5cm": null,
+    "apd_hard_ge5cm@0.05": null,
+    "apd_hard_ge20cm": null,
+    "bi": 0.11614590425823194,
+    "bi@0.05": 0.02507829531463132,
+    "pooled_apd_hard_ge5cm": 0.19447916666666668,
+    "pooled_apd_hard_ge20cm": NaN,
+    "pooled_bi": 0.0408993651127714
+   },
+   "UQ windows": {
+    "n_seqs": 20,
+    "apd_all": 0.7566699584960936,
+    "apd_hard_ge5cm": null,
+    "apd_hard_ge5cm@0.05": null,
+    "apd_hard_ge20cm": null,
+    "bi": 0.13484495794388843,
+    "bi@0.05": 0.030150840125597943,
+    "pooled_apd_hard_ge5cm": 0.2089375,
+    "pooled_apd_hard_ge20cm": NaN,
+    "pooled_bi": 0.05047528850538426
+   },
+   "OD uniform": {
+    "n_seqs": 20,
+    "apd_all": 0.6208668823242187,
+    "apd_hard_ge5cm": null,
+    "apd_hard_ge5cm@0.05": null,
+    "apd_hard_ge20cm": null,
+    "bi": 0.007545057706278797,
+    "bi@0.05": 0.0003815580286168521,
+    "pooled_apd_hard_ge5cm": 0.06664583333333333,
+    "pooled_apd_hard_ge20cm": NaN,
+    "pooled_bi": 0.0024904416149286192
+   },
+   "OD windows": {
+    "n_seqs": 20,
+    "apd_all": 0.49124897460937494,
+    "apd_hard_ge5cm": null,
+    "apd_hard_ge5cm@0.05": null,
+    "apd_hard_ge20cm": null,
+    "bi": 0.02559608147843442,
+    "bi@0.05": 0.0010022664821354602,
+    "pooled_apd_hard_ge5cm": 0.08160416666666667,
+    "pooled_apd_hard_ge20cm": NaN,
+    "pooled_bi": 0.008769160615945841
+   },
+   "OD anchor": {
+    "n_seqs": 20,
+    "apd_all": 0.2970627563476562,
+    "apd_hard_ge5cm": null,
+    "apd_hard_ge5cm@0.05": null,
+    "apd_hard_ge20cm": null,
+    "bi": 0.0,
+    "bi@0.05": 0.0,
+    "pooled_apd_hard_ge5cm": 0.024729166666666667,
+    "pooled_apd_hard_ge20cm": NaN,
+    "pooled_bi": 0.0
+   },
+   "P4D chunk-and-chain": {
+    "n_seqs": 20,
+    "apd_all": 0.17869183349609377,
+    "apd_hard_ge5cm": null,
+    "apd_hard_ge5cm@0.05": null,
+    "apd_hard_ge20cm": null,
+    "bi": 0.03364444213579831,
+    "bi@0.05": 0.002496461335584339,
+    "pooled_apd_hard_ge5cm": 0.3216041666666667,
+    "pooled_apd_hard_ge20cm": NaN,
+    "pooled_bi": 0.07681784699568557
+   }
+  },
+  "bootstrap": {
+   "UQ windows - UQ uniform / apd_hard_ge5cm": {
+    "n": 0,
+    "mean_diff": null,
+    "ci95": null,
+    "wins": null
+   },
+   "UQ windows - UQ uniform / apd_hard_ge20cm": {
+    "n": 0,
+    "mean_diff": null,
+    "ci95": null,
+    "wins": null
+   },
+   "UQ windows - UQ uniform / bi": {
+    "n": 13,
+    "mean_diff": 0.018699053685656494,
+    "ci95": [
+     -0.09413565014049594,
+     0.10909553930435728
+    ],
+    "wins": "7/13"
+   },
+   "OD windows - OD uniform / apd_hard_ge5cm": {
+    "n": 0,
+    "mean_diff": null,
+    "ci95": null,
+    "wins": null
+   },
+   "OD windows - OD uniform / apd_hard_ge20cm": {
+    "n": 0,
+    "mean_diff": null,
+    "ci95": null,
+    "wins": null
+   },
+   "OD windows - OD uniform / bi": {
+    "n": 13,
+    "mean_diff": 0.018051023772155624,
+    "ci95": [
+     -0.012069275440599147,
+     0.05950594360817426
+    ],
+    "wins": "2/13"
+   },
+   "OD anchor - OD uniform / apd_hard_ge5cm": {
+    "n": 0,
+    "mean_diff": null,
+    "ci95": null,
+    "wins": null
+   },
+   "OD anchor - OD uniform / apd_hard_ge20cm": {
+    "n": 0,
+    "mean_diff": null,
+    "ci95": null,
+    "wins": null
+   },
+   "OD anchor - OD uniform / bi": {
+    "n": 13,
+    "mean_diff": -0.007545057706278797,
+    "ci95": [
+     -0.015530772766233786,
+     -0.00016454134101192926
+    ],
+    "wins": "0/13"
+   }
+  },
+  "per_sequence": {
+   "UQ uniform": {
+    "Apartment_release_clean_seq137_M1292": {
+     "apd_all": 0.8641962890625,
+     "bi": 0.06771344455348381,
+     "bi_thresholds": 1,
+     "bi@0.05": 0.0046846846846846845
+    },
+    "Apartment_release_multiskeleton_party_seq127_71292": {
+     "apd_all": 0.8215859374999999,
+     "bi": 0.012048192771084338,
+     "bi_thresholds": 1,
+     "bi@0.05": 0.005279831045406547
+    },
+    "Apartment_release_multiuser_cook_seq116_M1292": {
+     "apd_all": 0.72981689453125,
+     "bi": NaN,
+     "bi_thresholds": 0,
+     "bi@0.05": 0.0
+    },
+    "Apartment_release_multiuser_cook_seq118_M1292": {
+     "apd_all": 0.697693115234375,
+     "bi": 0.011347517730496455,
+     "bi_thresholds": 1,
+     "bi@0.05": 0.0
+    },
+    "Apartment_release_multiuser_cook_seq141_M1292": {
+     "apd_all": 0.8476494140624999,
+     "bi": NaN,
+     "bi_thresholds": 0,
+     "bi@0.05": NaN
+    },
+    "Apartment_release_multiuser_cook_seq150_M1292": {
+     "apd_all": 0.655602294921875,
+     "bi": 0.0,
+     "bi_thresholds": 1,
+     "bi@0.05": 0.0
+    },
+    "Apartment_release_multiuser_meal_seq135_M1292": {
+     "apd_all": 0.692305908203125,
+     "bi": 0.11001642036124795,
+     "bi_thresholds": 1,
+     "bi@0.05": 0.06546762589928058
+    },
+    "Apartment_release_multiuser_meal_seq138_M1292": {
+     "apd_all": 0.726593994140625,
+     "bi": 5.2684263210579e-05,
+     "bi_thresholds": 1,
+     "bi@0.05": 0.00016399587667510074
+    },
+    "Apartment_release_multiuser_party_seq135_M1292": {
+     "apd_all": 0.7743828125,
+     "bi": 0.025060630557801132,
+     "bi_thresholds": 1,
+     "bi@0.05": 0.006644518272425249
+    },
+    "Apartment_release_multiuser_party_seq149_M1292": {
+     "apd_all": 0.654496826171875,
+     "bi": NaN,
+     "bi_thresholds": 0,
+     "bi@0.05": NaN
+    },
+    "Apartment_release_recognition_seq133_M1292": {
+     "apd_all": 0.7090478515625,
+     "bi": 0.0,
+     "bi_thresholds": 1,
+     "bi@0.05": 0.0
+    },
+    "Apartment_release_recognition_seq140_M1292": {
+     "apd_all": 0.7885073242187501,
+     "bi": NaN,
+     "bi_thresholds": 0,
+     "bi@0.05": 0.0
+    },
+    "Apartment_release_work_seq109_M1292": {
+     "apd_all": 0.686693603515625,
+     "bi": 0.0,
+     "bi_thresholds": 1,
+     "bi@0.05": 0.0
+    },
+    "Apartment_release_work_skeleton_seq131_M1292": {
+     "apd_all": 0.726887939453125,
+     "bi": NaN,
+     "bi_thresholds": 0,
+     "bi@0.05": 0.0
+    },
+    "Lite_release_recognition_BirdHouseToy_seq033_61283": {
+     "apd_all": 0.9337502441406249,
+     "bi": NaN,
+     "bi_thresholds": 0,
+     "bi@0.05": 0.016832440703902066
+    },
+    "Lite_release_recognition_BlackCeramicDishSmall_seq031_61283": {
+     "apd_all": 0.907614501953125,
+     "bi": 0.6829679595278246,
+     "bi_thresholds": 1,
+     "bi@0.05": 0.11210240496508922
+    },
+    "Lite_release_recognition_BlackCeramicDishSmall_seq034_61283": {
+     "apd_all": 0.905106689453125,
+     "bi": 0.023529411764705882,
+     "bi_thresholds": 1,
+     "bi@0.05": 0.0
+    },
+    "Lite_release_recognition_BookDeepLearning_seq031_61283": {
+     "apd_all": 0.918068115234375,
+     "bi": 0.5771604938271605,
+     "bi_thresholds": 1,
+     "bi@0.05": 0.19589322381930185
+    },
+    "Lite_release_recognition_ChoppingBoard_seq033_61283": {
+     "apd_all": 0.91235302734375,
+     "bi": 0.0,
+     "bi_thresholds": 1,
+     "bi@0.05": 0.019262295081967213
+    },
+    "Lite_release_recognition_WoodenFork_seq030_61283": {
+     "apd_all": 0.7902575683593751,
+     "bi": NaN,
+     "bi_thresholds": 0,
+     "bi@0.05": NaN
+    }
+   },
+   "UQ windows": {
+    "Apartment_release_clean_seq137_M1292": {
+     "apd_all": 0.8292744140625001,
+     "bi": 0.15309126594700687,
+     "bi_thresholds": 1,
+     "bi@0.05": 0.006486486486486486
+    },
+    "Apartment_release_multiskeleton_party_seq127_71292": {
+     "apd_all": 0.7847512207031251,
+     "bi": 0.10090361445783133,
+     "bi_thresholds": 1,
+     "bi@0.05": 0.014255543822597676
+    },
+    "Apartment_release_multiuser_cook_seq116_M1292": {
+     "apd_all": 0.6852011718750001,
+     "bi": NaN,
+     "bi_thresholds": 0,
+     "bi@0.05": 0.0
+    },
+    "Apartment_release_multiuser_cook_seq118_M1292": {
+     "apd_all": 0.656021240234375,
+     "bi": 0.04680851063829787,
+     "bi_thresholds": 1,
+     "bi@0.05": 0.0017152658662092624
+    },
+    "Apartment_release_multiuser_cook_seq141_M1292": {
+     "apd_all": 0.821405517578125,
+     "bi": NaN,
+     "bi_thresholds": 0,
+     "bi@0.05": NaN
+    },
+    "Apartment_release_multiuser_cook_seq150_M1292": {
+     "apd_all": 0.6117165527343751,
+     "bi": 0.0,
+     "bi_thresholds": 1,
+     "bi@0.05": 0.0
+    },
+    "Apartment_release_multiuser_meal_seq135_M1292": {
+     "apd_all": 0.654046630859375,
+     "bi": 0.08210180623973727,
+     "bi_thresholds": 1,
+     "bi@0.05": 0.0
+    },
+    "Apartment_release_multiuser_meal_seq138_M1292": {
+     "apd_all": 0.7076245117187501,
+     "bi": 0.002160054791633739,
+     "bi_thresholds": 1,
+     "bi@0.05": 0.00037484771811451597
+    },
+    "Apartment_release_multiuser_party_seq135_M1292": {
+     "apd_all": 0.73061865234375,
+     "bi": 0.004042037186742118,
+     "bi_thresholds": 1,
+     "bi@0.05": 0.0
+    },
+    "Apartment_release_multiuser_party_seq149_M1292": {
+     "apd_all": 0.6086003417968749,
+     "bi": NaN,
+     "bi_thresholds": 0,
+     "bi@0.05": NaN
+    },
+    "Apartment_release_recognition_seq133_M1292": {
+     "apd_all": 0.67272314453125,
+     "bi": 0.0,
+     "bi_thresholds": 1,
+     "bi@0.05": 0.012711864406779662
+    },
+    "Apartment_release_recognition_seq140_M1292": {
+     "apd_all": 0.757167236328125,
+     "bi": NaN,
+     "bi_thresholds": 0,
+     "bi@0.05": 0.0
+    },
+    "Apartment_release_work_seq109_M1292": {
+     "apd_all": 0.63037744140625,
+     "bi": 0.05379746835443038,
+     "bi_thresholds": 1,
+     "bi@0.05": 0.0
+    },
+    "Apartment_release_work_skeleton_seq131_M1292": {
+     "apd_all": 0.672209716796875,
+     "bi": NaN,
+     "bi_thresholds": 0,
+     "bi@0.05": 0.0
+    },
+    "Lite_release_recognition_BirdHouseToy_seq033_61283": {
+     "apd_all": 0.919655029296875,
+     "bi": NaN,
+     "bi_thresholds": 0,
+     "bi@0.05": 0.014154552410099464
+    },
+    "Lite_release_recognition_BlackCeramicDishSmall_seq031_61283": {
+     "apd_all": 0.89029052734375,
+     "bi": 0.15008431703204048,
+     "bi_thresholds": 1,
+     "bi@0.05": 0.025989138867339022
+    },
+    "Lite_release_recognition_BlackCeramicDishSmall_seq034_61283": {
+     "apd_all": 0.9154453124999999,
+     "bi": 0.31122994652406416,
+     "bi_thresholds": 1,
+     "bi@0.05": 0.0705521472392638
+    },
+    "Lite_release_recognition_BookDeepLearning_seq031_61283": {
+     "apd_all": 0.906434814453125,
+     "bi": 0.8487654320987654,
+     "bi_thresholds": 1,
+     "bi@0.05": 0.36632443531827513
+    },
+    "Lite_release_recognition_ChoppingBoard_seq033_61283": {
+     "apd_all": 0.8935170898437499,
+     "bi": 0.0,
+     "bi_thresholds": 1,
+     "bi@0.05": 0.0
+    },
+    "Lite_release_recognition_WoodenFork_seq030_61283": {
+     "apd_all": 0.786318603515625,
+     "bi": NaN,
+     "bi_thresholds": 0,
+     "bi@0.05": NaN
+    }
+   },
+   "OD uniform": {
+    "Apartment_release_clean_seq137_M1292": {
+     "apd_all": 0.70234228515625,
+     "bi": 0.03140333660451423,
+     "bi_thresholds": 1,
+     "bi@0.05": 0.006486486486486486
+    },
+    "Apartment_release_multiskeleton_party_seq127_71292": {
+     "apd_all": 0.536727783203125,
+     "bi": 0.0,
+     "bi_thresholds": 1,
+     "bi@0.05": 0.0
+    },
+    "Apartment_release_multiuser_cook_seq116_M1292": {
+     "apd_all": 0.45608349609375,
+     "bi": NaN,
+     "bi_thresholds": 0,
+     "bi@0.05": 0.0
+    },
+    "Apartment_release_multiuser_cook_seq118_M1292": {
+     "apd_all": 0.509232421875,
+     "bi": 0.0,
+     "bi_thresholds": 1,
+     "bi@0.05": 0.0
+    },
+    "Apartment_release_multiuser_cook_seq141_M1292": {
+     "apd_all": 0.739217529296875,
+     "bi": NaN,
+     "bi_thresholds": 0,
+     "bi@0.05": NaN
+    },
+    "Apartment_release_multiuser_cook_seq150_M1292": {
+     "apd_all": 0.55980126953125,
+     "bi": 0.0,
+     "bi_thresholds": 1,
+     "bi@0.05": 0.0
+    },
+    "Apartment_release_multiuser_meal_seq135_M1292": {
+     "apd_all": 0.5239931640625,
+     "bi": 0.0,
+     "bi_thresholds": 1,
+     "bi@0.05": 0.0
+    },
+    "Apartment_release_multiuser_meal_seq138_M1292": {
+     "apd_all": 0.459076416015625,
+     "bi": 0.0,
+     "bi_thresholds": 1,
+     "bi@0.05": 0.0
+    },
+    "Apartment_release_multiuser_party_seq135_M1292": {
+     "apd_all": 0.425191650390625,
+     "bi": 0.0,
+     "bi_thresholds": 1,
+     "bi@0.05": 0.0
+    },
+    "Apartment_release_multiuser_party_seq149_M1292": {
+     "apd_all": 0.3201201171875,
+     "bi": NaN,
+     "bi_thresholds": 0,
+     "bi@0.05": NaN
+    },
+    "Apartment_release_recognition_seq133_M1292": {
+     "apd_all": 0.45748974609375,
+     "bi": 0.0,
+     "bi_thresholds": 1,
+     "bi@0.05": 0.0
+    },
+    "Apartment_release_recognition_seq140_M1292": {
+     "apd_all": 0.75254931640625,
+     "bi": NaN,
+     "bi_thresholds": 0,
+     "bi@0.05": 0.0
+    },
+    "Apartment_release_work_seq109_M1292": {
+     "apd_all": 0.5568940429687499,
+     "bi": 0.028481012658227847,
+     "bi_thresholds": 1,
+     "bi@0.05": 0.0
+    },
+    "Apartment_release_work_skeleton_seq131_M1292": {
+     "apd_all": 0.521613525390625,
+     "bi": NaN,
+     "bi_thresholds": 0,
+     "bi@0.05": 0.0
+    },
+    "Lite_release_recognition_BirdHouseToy_seq033_61283": {
+     "apd_all": 0.7713020019531249,
+     "bi": NaN,
+     "bi_thresholds": 0,
+     "bi@0.05": 0.0
+    },
+    "Lite_release_recognition_BlackCeramicDishSmall_seq031_61283": {
+     "apd_all": 0.932230712890625,
+     "bi": 0.0,
+     "bi_thresholds": 1,
+     "bi@0.05": 0.0
+    },
+    "Lite_release_recognition_BlackCeramicDishSmall_seq034_61283": {
+     "apd_all": 0.77900830078125,
+     "bi": 0.0010695187165775401,
+     "bi_thresholds": 1,
+     "bi@0.05": 0.0
+    },
+    "Lite_release_recognition_BookDeepLearning_seq031_61283": {
+     "apd_all": 0.8464020996093751,
+     "bi": 0.0,
+     "bi_thresholds": 1,
+     "bi@0.05": 0.0
+    },
+    "Lite_release_recognition_ChoppingBoard_seq033_61283": {
+     "apd_all": 0.8099194335937501,
+     "bi": 0.03713188220230474,
+     "bi_thresholds": 1,
+     "bi@0.05": 0.0
+    },
+    "Lite_release_recognition_WoodenFork_seq030_61283": {
+     "apd_all": 0.758142333984375,
+     "bi": NaN,
+     "bi_thresholds": 0,
+     "bi@0.05": NaN
+    }
+   },
+   "OD windows": {
+    "Apartment_release_clean_seq137_M1292": {
+     "apd_all": 0.46685424804687503,
+     "bi": 0.0,
+     "bi_thresholds": 1,
+     "bi@0.05": 0.001081081081081081
+    },
+    "Apartment_release_multiskeleton_party_seq127_71292": {
+     "apd_all": 0.5161691894531251,
+     "bi": 0.0,
+     "bi_thresholds": 1,
+     "bi@0.05": 0.005279831045406547
+    },
+    "Apartment_release_multiuser_cook_seq116_M1292": {
+     "apd_all": 0.362842529296875,
+     "bi": NaN,
+     "bi_thresholds": 0,
+     "bi@0.05": 0.0
+    },
+    "Apartment_release_multiuser_cook_seq118_M1292": {
+     "apd_all": 0.20759399414062502,
+     "bi": 0.0,
+     "bi_thresholds": 1,
+     "bi@0.05": 0.0
+    },
+    "Apartment_release_multiuser_cook_seq141_M1292": {
+     "apd_all": 0.614033203125,
+     "bi": NaN,
+     "bi_thresholds": 0,
+     "bi@0.05": NaN
+    },
+    "Apartment_release_multiuser_cook_seq150_M1292": {
+     "apd_all": 0.47424072265625006,
+     "bi": 0.0,
+     "bi_thresholds": 1,
+     "bi@0.05": 0.0
+    },
+    "Apartment_release_multiuser_meal_seq135_M1292": {
+     "apd_all": 0.39170166015625,
+     "bi": 0.0,
+     "bi_thresholds": 1,
+     "bi@0.05": 0.0
+    },
+    "Apartment_release_multiuser_meal_seq138_M1292": {
+     "apd_all": 0.244842041015625,
+     "bi": 0.0,
+     "bi_thresholds": 1,
+     "bi@0.05": 0.0
+    },
+    "Apartment_release_multiuser_party_seq135_M1292": {
+     "apd_all": 0.31897875976562495,
+     "bi": 0.0,
+     "bi_thresholds": 1,
+     "bi@0.05": 0.0
+    },
+    "Apartment_release_multiuser_party_seq149_M1292": {
+     "apd_all": 0.151529052734375,
+     "bi": NaN,
+     "bi_thresholds": 0,
+     "bi@0.05": NaN
+    },
+    "Apartment_release_recognition_seq133_M1292": {
+     "apd_all": 0.43108544921875,
+     "bi": 0.0,
+     "bi_thresholds": 1,
+     "bi@0.05": 0.0
+    },
+    "Apartment_release_recognition_seq140_M1292": {
+     "apd_all": 0.54734033203125,
+     "bi": NaN,
+     "bi_thresholds": 0,
+     "bi@0.05": 0.0
+    },
+    "Apartment_release_work_seq109_M1292": {
+     "apd_all": 0.331931396484375,
+     "bi": 0.0,
+     "bi_thresholds": 1,
+     "bi@0.05": 0.0
+    },
+    "Apartment_release_work_skeleton_seq131_M1292": {
+     "apd_all": 0.32393286132812504,
+     "bi": NaN,
+     "bi_thresholds": 0,
+     "bi@0.05": 0.0
+    },
+    "Lite_release_recognition_BirdHouseToy_seq033_61283": {
+     "apd_all": 0.7439267578125,
+     "bi": NaN,
+     "bi_thresholds": 0,
+     "bi@0.05": 0.0
+    },
+    "Lite_release_recognition_BlackCeramicDishSmall_seq031_61283": {
+     "apd_all": 0.7956813964843751,
+     "bi": 0.0,
+     "bi_thresholds": 1,
+     "bi@0.05": 0.0
+    },
+    "Lite_release_recognition_BlackCeramicDishSmall_seq034_61283": {
+     "apd_all": 0.6230388183593749,
+     "bi": 0.11978609625668449,
+     "bi_thresholds": 1,
+     "bi@0.05": 0.0
+    },
+    "Lite_release_recognition_BookDeepLearning_seq031_61283": {
+     "apd_all": 0.8349042968749999,
+     "bi": 0.21296296296296297,
+     "bi_thresholds": 1,
+     "bi@0.05": 0.010677618069815195
+    },
+    "Lite_release_recognition_ChoppingBoard_seq033_61283": {
+     "apd_all": 0.7541618652343749,
+     "bi": 0.0,
+     "bi_thresholds": 1,
+     "bi@0.05": 0.0
+    },
+    "Lite_release_recognition_WoodenFork_seq030_61283": {
+     "apd_all": 0.69019091796875,
+     "bi": NaN,
+     "bi_thresholds": 0,
+     "bi@0.05": NaN
+    }
+   },
+   "OD anchor": {
+    "Apartment_release_clean_seq137_M1292": {
+     "apd_all": 0.366501953125,
+     "bi": 0.0,
+     "bi_thresholds": 1,
+     "bi@0.05": 0.0
+    },
+    "Apartment_release_multiskeleton_party_seq127_71292": {
+     "apd_all": 0.262152587890625,
+     "bi": 0.0,
+     "bi_thresholds": 1,
+     "bi@0.05": 0.0
+    },
+    "Apartment_release_multiuser_cook_seq116_M1292": {
+     "apd_all": 0.17852148437499998,
+     "bi": NaN,
+     "bi_thresholds": 0,
+     "bi@0.05": 0.0
+    },
+    "Apartment_release_multiuser_cook_seq118_M1292": {
+     "apd_all": 0.102362060546875,
+     "bi": 0.0,
+     "bi_thresholds": 1,
+     "bi@0.05": 0.0
+    },
+    "Apartment_release_multiuser_cook_seq141_M1292": {
+     "apd_all": 0.38702587890624995,
+     "bi": NaN,
+     "bi_thresholds": 0,
+     "bi@0.05": NaN
+    },
+    "Apartment_release_multiuser_cook_seq150_M1292": {
+     "apd_all": 0.1155556640625,
+     "bi": 0.0,
+     "bi_thresholds": 1,
+     "bi@0.05": 0.0
+    },
+    "Apartment_release_multiuser_meal_seq135_M1292": {
+     "apd_all": 0.2314580078125,
+     "bi": 0.0,
+     "bi_thresholds": 1,
+     "bi@0.05": 0.0
+    },
+    "Apartment_release_multiuser_meal_seq138_M1292": {
+     "apd_all": 0.144763427734375,
+     "bi": 0.0,
+     "bi_thresholds": 1,
+     "bi@0.05": 0.0
+    },
+    "Apartment_release_multiuser_party_seq135_M1292": {
+     "apd_all": 0.14883642578125,
+     "bi": 0.0,
+     "bi_thresholds": 1,
+     "bi@0.05": 0.0
+    },
+    "Apartment_release_multiuser_party_seq149_M1292": {
+     "apd_all": 0.058565673828125005,
+     "bi": NaN,
+     "bi_thresholds": 0,
+     "bi@0.05": NaN
+    },
+    "Apartment_release_recognition_seq133_M1292": {
+     "apd_all": 0.21922705078125,
+     "bi": 0.0,
+     "bi_thresholds": 1,
+     "bi@0.05": 0.0
+    },
+    "Apartment_release_recognition_seq140_M1292": {
+     "apd_all": 0.319769775390625,
+     "bi": NaN,
+     "bi_thresholds": 0,
+     "bi@0.05": 0.0
+    },
+    "Apartment_release_work_seq109_M1292": {
+     "apd_all": 0.133020263671875,
+     "bi": 0.0,
+     "bi_thresholds": 1,
+     "bi@0.05": 0.0
+    },
+    "Apartment_release_work_skeleton_seq131_M1292": {
+     "apd_all": 0.07968920898437501,
+     "bi": NaN,
+     "bi_thresholds": 0,
+     "bi@0.05": 0.0
+    },
+    "Lite_release_recognition_BirdHouseToy_seq033_61283": {
+     "apd_all": 0.44939697265625,
+     "bi": NaN,
+     "bi_thresholds": 0,
+     "bi@0.05": 0.0
+    },
+    "Lite_release_recognition_BlackCeramicDishSmall_seq031_61283": {
+     "apd_all": 0.6745053710937501,
+     "bi": 0.0,
+     "bi_thresholds": 1,
+     "bi@0.05": 0.0
+    },
+    "Lite_release_recognition_BlackCeramicDishSmall_seq034_61283": {
+     "apd_all": 0.47288671875,
+     "bi": 0.0,
+     "bi_thresholds": 1,
+     "bi@0.05": 0.0
+    },
+    "Lite_release_recognition_BookDeepLearning_seq031_61283": {
+     "apd_all": 0.36944921875000003,
+     "bi": 0.0,
+     "bi_thresholds": 1,
+     "bi@0.05": 0.0
+    },
+    "Lite_release_recognition_ChoppingBoard_seq033_61283": {
+     "apd_all": 0.634859375,
+     "bi": 0.0,
+     "bi_thresholds": 1,
+     "bi@0.05": 0.0
+    },
+    "Lite_release_recognition_WoodenFork_seq030_61283": {
+     "apd_all": 0.5927080078125,
+     "bi": NaN,
+     "bi_thresholds": 0,
+     "bi@0.05": NaN
+    }
+   },
+   "P4D chunk-and-chain": {
+    "Apartment_release_clean_seq137_M1292": {
+     "apd_all": 0.10696044921875,
+     "bi": 0.02649656526005888,
+     "bi_thresholds": 1,
+     "bi@0.05": 0.0018018018018018018
+    },
+    "Apartment_release_multiskeleton_party_seq127_71292": {
+     "apd_all": 0.065053955078125,
+     "bi": 0.0,
+     "bi_thresholds": 1,
+     "bi@0.05": 0.0
+    },
+    "Apartment_release_multiuser_cook_seq116_M1292": {
+     "apd_all": 0.162968505859375,
+     "bi": NaN,
+     "bi_thresholds": 0,
+     "bi@0.05": 0.0
+    },
+    "Apartment_release_multiuser_cook_seq118_M1292": {
+     "apd_all": 0.0016242675781250001,
+     "bi": 0.0,
+     "bi_thresholds": 1,
+     "bi@0.05": 0.0
+    },
+    "Apartment_release_multiuser_cook_seq141_M1292": {
+     "apd_all": 0.34619775390625,
+     "bi": NaN,
+     "bi_thresholds": 0,
+     "bi@0.05": NaN
+    },
+    "Apartment_release_multiuser_cook_seq150_M1292": {
+     "apd_all": 0.019812011718749998,
+     "bi": 0.0,
+     "bi_thresholds": 1,
+     "bi@0.05": 0.0
+    },
+    "Apartment_release_multiuser_meal_seq135_M1292": {
+     "apd_all": 0.049868896484375,
+     "bi": 0.0,
+     "bi_thresholds": 1,
+     "bi@0.05": 0.0007194244604316547
+    },
+    "Apartment_release_multiuser_meal_seq138_M1292": {
+     "apd_all": 0.13001367187500001,
+     "bi": 0.10052157420578474,
+     "bi_thresholds": 1,
+     "bi@0.05": 0.002155374379158467
+    },
+    "Apartment_release_multiuser_party_seq135_M1292": {
+     "apd_all": 0.1958984375,
+     "bi": 0.0,
+     "bi_thresholds": 1,
+     "bi@0.05": 0.0
+    },
+    "Apartment_release_multiuser_party_seq149_M1292": {
+     "apd_all": 0.021973388671875,
+     "bi": NaN,
+     "bi_thresholds": 0,
+     "bi@0.05": NaN
+    },
+    "Apartment_release_recognition_seq133_M1292": {
+     "apd_all": 0.0175859375,
+     "bi": 0.0,
+     "bi_thresholds": 1,
+     "bi@0.05": 0.0
+    },
+    "Apartment_release_recognition_seq140_M1292": {
+     "apd_all": 0.22255859374999998,
+     "bi": NaN,
+     "bi_thresholds": 0,
+     "bi@0.05": 0.0
+    },
+    "Apartment_release_work_seq109_M1292": {
+     "apd_all": 0.032957763671875,
+     "bi": 0.0,
+     "bi_thresholds": 1,
+     "bi@0.05": 0.0
+    },
+    "Apartment_release_work_skeleton_seq131_M1292": {
+     "apd_all": 0.140488037109375,
+     "bi": NaN,
+     "bi_thresholds": 0,
+     "bi@0.05": 0.0
+    },
+    "Lite_release_recognition_BirdHouseToy_seq033_61283": {
+     "apd_all": 0.27549609375,
+     "bi": NaN,
+     "bi_thresholds": 0,
+     "bi@0.05": 0.03366488140780413
+    },
+    "Lite_release_recognition_BlackCeramicDishSmall_seq031_61283": {
+     "apd_all": 0.42209863281250004,
+     "bi": 0.05733558178752108,
+     "bi_thresholds": 1,
+     "bi@0.05": 0.0
+    },
+    "Lite_release_recognition_BlackCeramicDishSmall_seq034_61283": {
+     "apd_all": 0.286180419921875,
+     "bi": 0.1518716577540107,
+     "bi_thresholds": 1,
+     "bi@0.05": 0.0
+    },
+    "Lite_release_recognition_BookDeepLearning_seq031_61283": {
+     "apd_all": 0.212116943359375,
+     "bi": 0.0,
+     "bi_thresholds": 1,
+     "bi@0.05": 0.0
+    },
+    "Lite_release_recognition_ChoppingBoard_seq033_61283": {
+     "apd_all": 0.492501953125,
+     "bi": 0.10115236875800256,
+     "bi_thresholds": 1,
+     "bi@0.05": 0.004098360655737705
+    },
+    "Lite_release_recognition_WoodenFork_seq030_61283": {
+     "apd_all": 0.37148095703125006,
+     "bi": NaN,
+     "bi_thresholds": 0,
+     "bi@0.05": NaN
+    }
+   }
+  }
+ },
+ "adtlong2000": {
+  "counts": {
+   "Apartment_release_clean_seq137_M1292": {
+    "tracks": 1024,
+    "ge5cm": 0,
+    "ge20cm": 0
+   },
+   "Apartment_release_multiskeleton_party_seq127_71292": {
+    "tracks": 1024,
+    "ge5cm": 0,
+    "ge20cm": 0
+   },
+   "Apartment_release_multiuser_cook_seq116_M1292": {
+    "tracks": 1024,
+    "ge5cm": 0,
+    "ge20cm": 0
+   },
+   "Apartment_release_multiuser_cook_seq118_M1292": {
+    "tracks": 1024,
+    "ge5cm": 0,
+    "ge20cm": 0
+   },
+   "Apartment_release_multiuser_cook_seq141_M1292": {
+    "tracks": 1024,
+    "ge5cm": 0,
+    "ge20cm": 0
+   },
+   "Apartment_release_multiuser_cook_seq150_M1292": {
+    "tracks": 1024,
+    "ge5cm": 0,
+    "ge20cm": 0
+   },
+   "Apartment_release_multiuser_meal_seq135_M1292": {
+    "tracks": 1024,
+    "ge5cm": 0,
+    "ge20cm": 0
+   },
+   "Apartment_release_multiuser_meal_seq138_M1292": {
+    "tracks": 1024,
+    "ge5cm": 130,
+    "ge20cm": 0
+   },
+   "Apartment_release_multiuser_party_seq135_M1292": {
+    "tracks": 1024,
+    "ge5cm": 7,
+    "ge20cm": 0
+   },
+   "Apartment_release_multiuser_party_seq149_M1292": {
+    "tracks": 1024,
+    "ge5cm": 0,
+    "ge20cm": 0
+   },
+   "Apartment_release_recognition_seq133_M1292": {
+    "tracks": 1024,
+    "ge5cm": 1,
+    "ge20cm": 0
+   },
+   "Apartment_release_recognition_seq140_M1292": {
+    "tracks": 1024,
+    "ge5cm": 2,
+    "ge20cm": 0
+   },
+   "Apartment_release_work_seq109_M1292": {
+    "tracks": 1024,
+    "ge5cm": 2,
+    "ge20cm": 0
+   },
+   "Apartment_release_work_skeleton_seq131_M1292": {
+    "tracks": 1024,
+    "ge5cm": 0,
+    "ge20cm": 0
+   },
+   "Lite_release_recognition_BirdHouseToy_seq033_61283": {
+    "tracks": 1024,
+    "ge5cm": 19,
+    "ge20cm": 0
+   },
+   "Lite_release_recognition_BlackCeramicDishSmall_seq031_61283": {
+    "tracks": 1024,
+    "ge5cm": 18,
+    "ge20cm": 0
+   },
+   "Lite_release_recognition_BlackCeramicDishSmall_seq034_61283": {
+    "tracks": 1024,
+    "ge5cm": 19,
+    "ge20cm": 0
+   },
+   "Lite_release_recognition_BookDeepLearning_seq031_61283": {
+    "tracks": 1024,
+    "ge5cm": 9,
+    "ge20cm": 0
+   },
+   "Lite_release_recognition_ChoppingBoard_seq033_61283": {
+    "tracks": 1024,
+    "ge5cm": 23,
+    "ge20cm": 0
+   },
+   "Lite_release_recognition_WoodenFork_seq030_61283": {
+    "tracks": 1024,
+    "ge5cm": 1,
+    "ge20cm": 1
+   }
+  },
+  "summary": {
+   "UQ uniform": {
+    "n_seqs": 20,
+    "apd_all": 0.7758730102539062,
+    "apd_hard_ge5cm": 0.3792653428093645,
+    "apd_hard_ge5cm@0.05": 0.022280267558528428,
+    "apd_hard_ge20cm": null,
+    "bi": 0.1367123736140263,
+    "bi@0.05": 0.024009525459104016,
+    "pooled_apd_hard_ge5cm": 0.37315963203463204,
+    "pooled_apd_hard_ge20cm": 0.161125,
+    "pooled_bi": 0.0568801820085266
+   },
+   "UQ windows": {
+    "n_seqs": 20,
+    "apd_all": 0.7397903625488281,
+    "apd_hard_ge5cm": 0.34226582357859536,
+    "apd_hard_ge5cm@0.05": 0.015162876254180602,
+    "apd_hard_ge20cm": null,
+    "bi": 0.17687518947897526,
+    "bi@0.05": 0.03632070472983972,
+    "pooled_apd_hard_ge5cm": 0.32628030303030303,
+    "pooled_apd_hard_ge20cm": 0.15525,
+    "pooled_bi": 0.09300680552651264
+   },
+   "OD uniform": {
+    "n_seqs": 20,
+    "apd_all": 0.49488458251953127,
+    "apd_hard_ge5cm": 0.06769053093645484,
+    "apd_hard_ge5cm@0.05": 0.0,
+    "apd_hard_ge20cm": null,
+    "bi": 0.016810751488989757,
+    "bi@0.05": 0.01449375866851595,
+    "pooled_apd_hard_ge5cm": 0.12878896103896104,
+    "pooled_apd_hard_ge20cm": 0.033625,
+    "pooled_bi": 0.010759978549163338
+   },
+   "OD windows": {
+    "n_seqs": 20,
+    "apd_all": 0.41530474853515625,
+    "apd_hard_ge5cm": 0.06606298076923077,
+    "apd_hard_ge5cm@0.05": 0.0002173913043478261,
+    "apd_hard_ge20cm": null,
+    "bi": 0.029373132012458003,
+    "bi@0.05": 0.005434152555227056,
+    "pooled_apd_hard_ge5cm": 0.0808582251082251,
+    "pooled_apd_hard_ge20cm": 0.035,
+    "pooled_bi": 0.013877337692224816
+   },
+   "OD anchor": {
+    "n_seqs": 20,
+    "apd_all": 0.26943916015624997,
+    "apd_hard_ge5cm": 0.05072805183946489,
+    "apd_hard_ge5cm@0.05": 0.000532608695652174,
+    "apd_hard_ge20cm": null,
+    "bi": 0.02561478903048454,
+    "bi@0.05": 0.002427834648571603,
+    "pooled_apd_hard_ge5cm": 0.0439280303030303,
+    "pooled_apd_hard_ge20cm": 0.028875,
+    "pooled_bi": 0.015512714958010173
+   },
+   "P4D chunk-and-chain": {
+    "n_seqs": 20,
+    "apd_all": 0.09144224853515626,
+    "apd_hard_ge5cm": 0.25050854933110367,
+    "apd_hard_ge5cm@0.05": 0.0011866220735785953,
+    "apd_hard_ge20cm": null,
+    "bi": 0.09748539769289179,
+    "bi@0.05": 0.0024133247878981357,
+    "pooled_apd_hard_ge5cm": 0.2737987012987013,
+    "pooled_apd_hard_ge20cm": 0.049125,
+    "pooled_bi": 0.07962347438012614
+   }
+  },
+  "bootstrap": {
+   "UQ windows - UQ uniform / apd_hard_ge5cm": {
+    "n": 2,
+    "mean_diff": -0.036999519230769176,
+    "ci95": [
+     -0.0841249999999999,
+     0.010125961538461542
+    ],
+    "wins": "1/2"
+   },
+   "UQ windows - UQ uniform / apd_hard_ge20cm": {
+    "n": 0,
+    "mean_diff": null,
+    "ci95": null,
+    "wins": null
+   },
+   "UQ windows - UQ uniform / bi": {
+    "n": 20,
+    "mean_diff": 0.040162815864948964,
+    "ci95": [
+     -0.0010244780363411214,
+     0.07989514707136912
+    ],
+    "wins": "13/20"
+   },
+   "OD windows - OD uniform / apd_hard_ge5cm": {
+    "n": 2,
+    "mean_diff": -0.0016275501672240768,
+    "ci95": [
+     -0.010744230769230756,
+     0.007489130434782602
+    ],
+    "wins": "1/2"
+   },
+   "OD windows - OD uniform / apd_hard_ge20cm": {
+    "n": 0,
+    "mean_diff": null,
+    "ci95": null,
+    "wins": null
+   },
+   "OD windows - OD uniform / bi": {
+    "n": 20,
+    "mean_diff": 0.012562380523468248,
+    "ci95": [
+     -0.017892872937931372,
+     0.04975434983498873
+    ],
+    "wins": "6/20"
+   },
+   "OD anchor - OD uniform / apd_hard_ge5cm": {
+    "n": 2,
+    "mean_diff": -0.016962479096989957,
+    "ci95": [
+     -0.05078365384615384,
+     0.016858695652173926
+    ],
+    "wins": "1/2"
+   },
+   "OD anchor - OD uniform / apd_hard_ge20cm": {
+    "n": 0,
+    "mean_diff": null,
+    "ci95": null,
+    "wins": null
+   },
+   "OD anchor - OD uniform / bi": {
+    "n": 20,
+    "mean_diff": 0.008804037541494784,
+    "ci95": [
+     -0.025427394836890525,
+     0.047892501086564135
+    ],
+    "wins": "4/20"
+   }
+  },
+  "per_sequence": {
+   "UQ uniform": {
+    "Apartment_release_clean_seq137_M1292": {
+     "apd_all": 0.857242919921875,
+     "bi": 0.04956018021883716,
+     "bi_thresholds": 1,
+     "bi@0.05": 0.023094688221709007
+    },
+    "Apartment_release_multiskeleton_party_seq127_71292": {
+     "apd_all": 0.8077856445312499,
+     "bi": 0.12809049651154913,
+     "bi_thresholds": 2,
+     "bi@0.05": 0.0
+    },
+    "Apartment_release_multiuser_cook_seq116_M1292": {
+     "apd_all": 0.5351102294921876,
+     "bi": 0.18699186991869918,
+     "bi_thresholds": 1,
+     "bi@0.05": 0.029415225320625956
+    },
+    "Apartment_release_multiuser_cook_seq118_M1292": {
+     "apd_all": 0.655244873046875,
+     "bi": 0.03145450417081574,
+     "bi_thresholds": 3,
+     "bi@0.05": 0.041349292709466814
+    },
+    "Apartment_release_multiuser_cook_seq141_M1292": {
+     "apd_all": 0.8639007568359376,
+     "bi": 0.20538243626062322,
+     "bi_thresholds": 1,
+     "bi@0.05": 0.18793342579750347
+    },
+    "Apartment_release_multiuser_cook_seq150_M1292": {
+     "apd_all": 0.721881591796875,
+     "bi": 0.19671052631578947,
+     "bi_thresholds": 2,
+     "bi@0.05": 0.005828476269775187
+    },
+    "Apartment_release_multiuser_meal_seq135_M1292": {
+     "apd_all": 0.6980394287109375,
+     "bi": 0.05602094240837696,
+     "bi_thresholds": 2,
+     "bi@0.05": 0.08580672387114925
+    },
+    "Apartment_release_multiuser_meal_seq138_M1292": {
+     "apd_all": 0.7163300781249999,
+     "apd_hard_ge5cm": 0.17574807692307692,
+     "apd_hard_ge5cm@0.05": 0.02966923076923077,
+     "bi": 0.011055130910541043,
+     "bi_thresholds": 3,
+     "bi@0.05": 0.01319371242572021
+    },
+    "Apartment_release_multiuser_party_seq135_M1292": {
+     "apd_all": 0.672586669921875,
+     "bi": 0.03905477522382804,
+     "bi_thresholds": 2,
+     "bi@0.05": 0.01338887235941684
+    },
+    "Apartment_release_multiuser_party_seq149_M1292": {
+     "apd_all": 0.683618408203125,
+     "bi": 0.014705882352941176,
+     "bi_thresholds": 1,
+     "bi@0.05": 0.0
+    },
+    "Apartment_release_recognition_seq133_M1292": {
+     "apd_all": 0.696184814453125,
+     "bi": 0.03300970873786408,
+     "bi_thresholds": 1,
+     "bi@0.05": 0.0
+    },
+    "Apartment_release_recognition_seq140_M1292": {
+     "apd_all": 0.77937548828125,
+     "bi": 0.0,
+     "bi_thresholds": 2,
+     "bi@0.05": 0.0
+    },
+    "Apartment_release_work_seq109_M1292": {
+     "apd_all": 0.7736473388671875,
+     "bi": 0.1280701754385965,
+     "bi_thresholds": 1,
+     "bi@0.05": 0.01539338654503991
+    },
+    "Apartment_release_work_skeleton_seq131_M1292": {
+     "apd_all": 0.7030664062499999,
+     "bi": 0.000970873786407767,
+     "bi_thresholds": 2,
+     "bi@0.05": 0.0
+    },
+    "Lite_release_recognition_BirdHouseToy_seq033_61283": {
+     "apd_all": 0.913718505859375,
+     "bi": 0.5514200998751561,
+     "bi_thresholds": 2,
+     "bi@0.05": 0.009890157979957114
+    },
+    "Lite_release_recognition_BlackCeramicDishSmall_seq031_61283": {
+     "apd_all": 0.8881536865234375,
+     "bi": 0.45010568400173556,
+     "bi_thresholds": 2,
+     "bi@0.05": 0.01737919341165072
+    },
+    "Lite_release_recognition_BlackCeramicDishSmall_seq034_61283": {
+     "apd_all": 0.896245849609375,
+     "bi": 0.44317036557992645,
+     "bi_thresholds": 2,
+     "bi@0.05": 0.00030593514174994904
+    },
+    "Lite_release_recognition_BookDeepLearning_seq031_61283": {
+     "apd_all": 0.8960958251953124,
+     "bi": 0.1824185834661808,
+     "bi_thresholds": 1,
+     "bi@0.05": 0.024830699774266364
+    },
+    "Lite_release_recognition_ChoppingBoard_seq033_61283": {
+     "apd_all": 0.9287056884765624,
+     "apd_hard_ge5cm": 0.5827826086956521,
+     "apd_hard_ge5cm@0.05": 0.014891304347826087,
+     "bi": 0.026055237102657634,
+     "bi_thresholds": 1,
+     "bi@0.05": 0.012380719354049425
+    },
+    "Lite_release_recognition_WoodenFork_seq030_61283": {
+     "apd_all": 0.8305260009765625,
+     "bi": 0.0,
+     "bi_thresholds": 3,
+     "bi@0.05": 0.0
+    }
+   },
+   "UQ windows": {
+    "Apartment_release_clean_seq137_M1292": {
+     "apd_all": 0.811444580078125,
+     "bi": 0.08538940141600515,
+     "bi_thresholds": 1,
+     "bi@0.05": 0.008929946112394149
+    },
+    "Apartment_release_multiskeleton_party_seq127_71292": {
+     "apd_all": 0.8060177001953124,
+     "bi": 0.274575471943893,
+     "bi_thresholds": 2,
+     "bi@0.05": 0.01131687242798354
+    },
+    "Apartment_release_multiuser_cook_seq116_M1292": {
+     "apd_all": 0.551389404296875,
+     "bi": 0.3771106941838649,
+     "bi_thresholds": 1,
+     "bi@0.05": 0.16401929638781032
+    },
+    "Apartment_release_multiuser_cook_seq118_M1292": {
+     "apd_all": 0.6023261718749999,
+     "bi": 0.06247286335377938,
+     "bi_thresholds": 3,
+     "bi@0.05": 0.01245314955869907
+    },
+    "Apartment_release_multiuser_cook_seq141_M1292": {
+     "apd_all": 0.8362254638671874,
+     "bi": 0.3980169971671388,
+     "bi_thresholds": 1,
+     "bi@0.05": 0.1823855755894591
+    },
+    "Apartment_release_multiuser_cook_seq150_M1292": {
+     "apd_all": 0.6586503906250001,
+     "bi": 0.17519936204146733,
+     "bi_thresholds": 2,
+     "bi@0.05": 0.0
+    },
+    "Apartment_release_multiuser_meal_seq135_M1292": {
+     "apd_all": 0.6478936767578125,
+     "bi": 0.10256357908832472,
+     "bi_thresholds": 2,
+     "bi@0.05": 0.027570685047123365
+    },
+    "Apartment_release_multiuser_meal_seq138_M1292": {
+     "apd_all": 0.7021737060546875,
+     "apd_hard_ge5cm": 0.18587403846153847,
+     "apd_hard_ge5cm@0.05": 0.01236923076923077,
+     "bi": 0.09261317156019684,
+     "bi_thresholds": 3,
+     "bi@0.05": 0.00982288686304718
+    },
+    "Apartment_release_multiuser_party_seq135_M1292": {
+     "apd_all": 0.6230081787109375,
+     "bi": 0.013380920776388684,
+     "bi_thresholds": 2,
+     "bi@0.05": 0.0
+    },
+    "Apartment_release_multiuser_party_seq149_M1292": {
+     "apd_all": 0.5763041992187501,
+     "bi": 0.0,
+     "bi_thresholds": 1,
+     "bi@0.05": 0.0
+    },
+    "Apartment_release_recognition_seq133_M1292": {
+     "apd_all": 0.63226171875,
+     "bi": 0.05048543689320388,
+     "bi_thresholds": 1,
+     "bi@0.05": 0.013333333333333334
+    },
+    "Apartment_release_recognition_seq140_M1292": {
+     "apd_all": 0.7349490966796874,
+     "bi": 0.0033140016570008283,
+     "bi_thresholds": 2,
+     "bi@0.05": 0.0
+    },
+    "Apartment_release_work_seq109_M1292": {
+     "apd_all": 0.69041650390625,
+     "bi": 0.10438596491228071,
+     "bi_thresholds": 1,
+     "bi@0.05": 0.028506271379703536
+    },
+    "Apartment_release_work_skeleton_seq131_M1292": {
+     "apd_all": 0.6411466064453125,
+     "bi": 0.000970873786407767,
+     "bi_thresholds": 2,
+     "bi@0.05": 0.0
+    },
+    "Lite_release_recognition_BirdHouseToy_seq033_61283": {
+     "apd_all": 0.9013262939453126,
+     "bi": 0.6274188514357053,
+     "bi_thresholds": 2,
+     "bi@0.05": 0.03829154085160387
+    },
+    "Lite_release_recognition_BlackCeramicDishSmall_seq031_61283": {
+     "apd_all": 0.8782277832031251,
+     "bi": 0.24778569805161263,
+     "bi_thresholds": 2,
+     "bi@0.05": 0.02113358362601429
+    },
+    "Lite_release_recognition_BlackCeramicDishSmall_seq034_61283": {
+     "apd_all": 0.8993927001953125,
+     "bi": 0.5277610265221876,
+     "bi_thresholds": 2,
+     "bi@0.05": 0.04308586579645115
+    },
+    "Lite_release_recognition_BookDeepLearning_seq031_61283": {
+     "apd_all": 0.9012241210937499,
+     "bi": 0.37554087907082667,
+     "bi_thresholds": 1,
+     "bi@0.05": 0.15871409667626682
+    },
+    "Lite_release_recognition_ChoppingBoard_seq033_61283": {
+     "apd_all": 0.89495947265625,
+     "apd_hard_ge5cm": 0.49865760869565223,
+     "apd_hard_ge5cm@0.05": 0.017956521739130434,
+     "bi": 0.017926003126628454,
+     "bi_thresholds": 1,
+     "bi@0.05": 0.0068509909469048206
+    },
+    "Lite_release_recognition_WoodenFork_seq030_61283": {
+     "apd_all": 0.806469482421875,
+     "bi": 0.0005925925925925926,
+     "bi_thresholds": 3,
+     "bi@0.05": 0.0
+    }
+   },
+   "OD uniform": {
+    "Apartment_release_clean_seq137_M1292": {
+     "apd_all": 0.3431533203125,
+     "bi": 0.0,
+     "bi_thresholds": 1,
+     "bi@0.05": 0.0
+    },
+    "Apartment_release_multiskeleton_party_seq127_71292": {
+     "apd_all": 0.5126781005859375,
+     "bi": 0.008200073989547673,
+     "bi_thresholds": 2,
+     "bi@0.05": 0.0
+    },
+    "Apartment_release_multiuser_cook_seq116_M1292": {
+     "apd_all": 0.2293389892578125,
+     "bi": 0.0,
+     "bi_thresholds": 1,
+     "bi@0.05": 0.0
+    },
+    "Apartment_release_multiuser_cook_seq118_M1292": {
+     "apd_all": 0.3395621337890625,
+     "bi": 0.0,
+     "bi_thresholds": 3,
+     "bi@0.05": 0.0
+    },
+    "Apartment_release_multiuser_cook_seq141_M1292": {
+     "apd_all": 0.7475596923828125,
+     "bi": 0.2507082152974504,
+     "bi_thresholds": 1,
+     "bi@0.05": 0.289875173370319
+    },
+    "Apartment_release_multiuser_cook_seq150_M1292": {
+     "apd_all": 0.35325634765625,
+     "bi": 0.0,
+     "bi_thresholds": 2,
+     "bi@0.05": 0.0
+    },
+    "Apartment_release_multiuser_meal_seq135_M1292": {
+     "apd_all": 0.186820556640625,
+     "bi": 0.0,
+     "bi_thresholds": 2,
+     "bi@0.05": 0.0
+    },
+    "Apartment_release_multiuser_meal_seq138_M1292": {
+     "apd_all": 0.407359619140625,
+     "apd_hard_ge5cm": 0.0739951923076923,
+     "apd_hard_ge5cm@0.05": 0.0,
+     "bi": 0.0,
+     "bi_thresholds": 3,
+     "bi@0.05": 0.0
+    },
+    "Apartment_release_multiuser_party_seq135_M1292": {
+     "apd_all": 0.32798413085937494,
+     "bi": 0.0,
+     "bi_thresholds": 2,
+     "bi@0.05": 0.0
+    },
+    "Apartment_release_multiuser_party_seq149_M1292": {
+     "apd_all": 0.2622947998046875,
+     "bi": 0.0,
+     "bi_thresholds": 1,
+     "bi@0.05": 0.0
+    },
+    "Apartment_release_recognition_seq133_M1292": {
+     "apd_all": 0.3691434326171875,
+     "bi": 0.0,
+     "bi_thresholds": 1,
+     "bi@0.05": 0.0
+    },
+    "Apartment_release_recognition_seq140_M1292": {
+     "apd_all": 0.5982098388671875,
+     "bi": 0.0,
+     "bi_thresholds": 2,
+     "bi@0.05": 0.0
+    },
+    "Apartment_release_work_seq109_M1292": {
+     "apd_all": 0.14811169433593752,
+     "bi": 0.0,
+     "bi_thresholds": 1,
+     "bi@0.05": 0.0
+    },
+    "Apartment_release_work_skeleton_seq131_M1292": {
+     "apd_all": 0.4082200927734375,
+     "bi": 0.0,
+     "bi_thresholds": 2,
+     "bi@0.05": 0.0
+    },
+    "Lite_release_recognition_BirdHouseToy_seq033_61283": {
+     "apd_all": 0.729087890625,
+     "bi": 0.00023408239700374532,
+     "bi_thresholds": 2,
+     "bi@0.05": 0.0
+    },
+    "Lite_release_recognition_BlackCeramicDishSmall_seq031_61283": {
+     "apd_all": 0.8835301513671875,
+     "bi": 0.0,
+     "bi_thresholds": 2,
+     "bi@0.05": 0.0
+    },
+    "Lite_release_recognition_BlackCeramicDishSmall_seq034_61283": {
+     "apd_all": 0.740790771484375,
+     "bi": 0.07707265809579332,
+     "bi_thresholds": 2,
+     "bi@0.05": 0.0
+    },
+    "Lite_release_recognition_BookDeepLearning_seq031_61283": {
+     "apd_all": 0.8427799072265624,
+     "bi": 0.0,
+     "bi_thresholds": 1,
+     "bi@0.05": 0.0
+    },
+    "Lite_release_recognition_ChoppingBoard_seq033_61283": {
+     "apd_all": 0.7637548828125,
+     "apd_hard_ge5cm": 0.06138586956521739,
+     "apd_hard_ge5cm@0.05": 0.0,
+     "bi": 0.0,
+     "bi_thresholds": 1,
+     "bi@0.05": 0.0
+    },
+    "Lite_release_recognition_WoodenFork_seq030_61283": {
+     "apd_all": 0.7040552978515624,
+     "bi": 0.0,
+     "bi_thresholds": 3,
+     "bi@0.05": 0.0
+    }
+   },
+   "OD windows": {
+    "Apartment_release_clean_seq137_M1292": {
+     "apd_all": 0.367358642578125,
+     "bi": 0.0012872774082814847,
+     "bi_thresholds": 1,
+     "bi@0.05": 0.0009237875288683603
+    },
+    "Apartment_release_multiskeleton_party_seq127_71292": {
+     "apd_all": 0.42701904296875004,
+     "bi": 0.0,
+     "bi_thresholds": 2,
+     "bi@0.05": 0.0
+    },
+    "Apartment_release_multiuser_cook_seq116_M1292": {
+     "apd_all": 0.2548525390625,
+     "bi": 0.0,
+     "bi_thresholds": 1,
+     "bi@0.05": 0.0
+    },
+    "Apartment_release_multiuser_cook_seq118_M1292": {
+     "apd_all": 0.143891357421875,
+     "bi": 0.0,
+     "bi_thresholds": 3,
+     "bi@0.05": 0.0
+    },
+    "Apartment_release_multiuser_cook_seq141_M1292": {
+     "apd_all": 0.5822193603515625,
+     "bi": 0.0821529745042493,
+     "bi_thresholds": 1,
+     "bi@0.05": 0.09986130374479889
+    },
+    "Apartment_release_multiuser_cook_seq150_M1292": {
+     "apd_all": 0.333932373046875,
+     "bi": 0.022727272727272728,
+     "bi_thresholds": 2,
+     "bi@0.05": 0.0
+    },
+    "Apartment_release_multiuser_meal_seq135_M1292": {
+     "apd_all": 0.29028759765625,
+     "bi": 0.1069182389937107,
+     "bi_thresholds": 2,
+     "bi@0.05": 0.0
+    },
+    "Apartment_release_multiuser_meal_seq138_M1292": {
+     "apd_all": 0.17671850585937499,
+     "apd_hard_ge5cm": 0.06325096153846155,
+     "apd_hard_ge5cm@0.05": 0.0,
+     "bi": 0.0,
+     "bi_thresholds": 3,
+     "bi@0.05": 0.0
+    },
+    "Apartment_release_multiuser_party_seq135_M1292": {
+     "apd_all": 0.173994140625,
+     "bi": 0.0,
+     "bi_thresholds": 2,
+     "bi@0.05": 0.0
+    },
+    "Apartment_release_multiuser_party_seq149_M1292": {
+     "apd_all": 0.0742698974609375,
+     "bi": 0.0,
+     "bi_thresholds": 1,
+     "bi@0.05": 0.0
+    },
+    "Apartment_release_recognition_seq133_M1292": {
+     "apd_all": 0.346630615234375,
+     "bi": 0.0,
+     "bi_thresholds": 1,
+     "bi@0.05": 0.0
+    },
+    "Apartment_release_recognition_seq140_M1292": {
+     "apd_all": 0.319603271484375,
+     "bi": 0.0,
+     "bi_thresholds": 2,
+     "bi@0.05": 0.0
+    },
+    "Apartment_release_work_seq109_M1292": {
+     "apd_all": 0.30150097656249997,
+     "bi": 0.0,
+     "bi_thresholds": 1,
+     "bi@0.05": 0.0
+    },
+    "Apartment_release_work_skeleton_seq131_M1292": {
+     "apd_all": 0.224566650390625,
+     "bi": 0.0,
+     "bi_thresholds": 2,
+     "bi@0.05": 0.0
+    },
+    "Lite_release_recognition_BirdHouseToy_seq033_61283": {
+     "apd_all": 0.7283734130859375,
+     "bi": 0.0012484394506866417,
+     "bi_thresholds": 2,
+     "bi@0.05": 0.005645267165550741
+    },
+    "Lite_release_recognition_BlackCeramicDishSmall_seq031_61283": {
+     "apd_all": 0.781071044921875,
+     "bi": 0.0,
+     "bi_thresholds": 2,
+     "bi@0.05": 0.001998304468935449
+    },
+    "Lite_release_recognition_BlackCeramicDishSmall_seq034_61283": {
+     "apd_all": 0.5996365966796875,
+     "bi": 0.3612860322458064,
+     "bi_thresholds": 2,
+     "bi@0.05": 0.0
+    },
+    "Lite_release_recognition_BookDeepLearning_seq031_61283": {
+     "apd_all": 0.7402130126953126,
+     "bi": 0.011842404919152812,
+     "bi_thresholds": 1,
+     "bi@0.05": 0.0
+    },
+    "Lite_release_recognition_ChoppingBoard_seq033_61283": {
+     "apd_all": 0.7430776367187499,
+     "apd_hard_ge5cm": 0.06887499999999999,
+     "apd_hard_ge5cm@0.05": 0.0004347826086956522,
+     "bi": 0.0,
+     "bi_thresholds": 1,
+     "bi@0.05": 0.0
+    },
+    "Lite_release_recognition_WoodenFork_seq030_61283": {
+     "apd_all": 0.6968782958984375,
+     "bi": 0.0,
+     "bi_thresholds": 3,
+     "bi@0.05": 0.0002543881963876876
+    }
+   },
+   "OD anchor": {
+    "Apartment_release_clean_seq137_M1292": {
+     "apd_all": 0.3304654541015625,
+     "bi": 0.0017163698777086461,
+     "bi_thresholds": 1,
+     "bi@0.05": 0.0
+    },
+    "Apartment_release_multiskeleton_party_seq127_71292": {
+     "apd_all": 0.2395616455078125,
+     "bi": 0.030456859404227824,
+     "bi_thresholds": 2,
+     "bi@0.05": 0.0
+    },
+    "Apartment_release_multiuser_cook_seq116_M1292": {
+     "apd_all": 0.133032958984375,
+     "bi": 0.0,
+     "bi_thresholds": 1,
+     "bi@0.05": 0.0009412872102600306
+    },
+    "Apartment_release_multiuser_cook_seq118_M1292": {
+     "apd_all": 0.0981041259765625,
+     "bi": 0.0,
+     "bi_thresholds": 3,
+     "bi@0.05": 0.0
+    },
+    "Apartment_release_multiuser_cook_seq141_M1292": {
+     "apd_all": 0.37531982421875,
+     "bi": 0.0453257790368272,
+     "bi_thresholds": 1,
+     "bi@0.05": 0.03467406380027739
+    },
+    "Apartment_release_multiuser_cook_seq150_M1292": {
+     "apd_all": 0.1614503173828125,
+     "bi": 0.0,
+     "bi_thresholds": 2,
+     "bi@0.05": 0.0
+    },
+    "Apartment_release_multiuser_meal_seq135_M1292": {
+     "apd_all": 0.2004593505859375,
+     "bi": 0.06843842953889383,
+     "bi_thresholds": 2,
+     "bi@0.05": 0.01294134196089464
+    },
+    "Apartment_release_multiuser_meal_seq138_M1292": {
+     "apd_all": 0.15519042968750002,
+     "apd_hard_ge5cm": 0.02321153846153846,
+     "apd_hard_ge5cm@0.05": 0.0,
+     "bi": 0.0,
+     "bi_thresholds": 3,
+     "bi@0.05": 0.0
+    },
+    "Apartment_release_multiuser_party_seq135_M1292": {
+     "apd_all": 0.0488607177734375,
+     "bi": 0.0,
+     "bi_thresholds": 2,
+     "bi@0.05": 0.0
+    },
+    "Apartment_release_multiuser_party_seq149_M1292": {
+     "apd_all": 0.053671630859375,
+     "bi": 0.0,
+     "bi_thresholds": 1,
+     "bi@0.05": 0.0
+    },
+    "Apartment_release_recognition_seq133_M1292": {
+     "apd_all": 0.21147436523437502,
+     "bi": 0.0,
+     "bi_thresholds": 1,
+     "bi@0.05": 0.0
+    },
+    "Apartment_release_recognition_seq140_M1292": {
+     "apd_all": 0.14637548828125002,
+     "bi": 0.0,
+     "bi_thresholds": 2,
+     "bi@0.05": 0.0
+    },
+    "Apartment_release_work_seq109_M1292": {
+     "apd_all": 0.1356480712890625,
+     "bi": 0.0,
+     "bi_thresholds": 1,
+     "bi@0.05": 0.0
+    },
+    "Apartment_release_work_skeleton_seq131_M1292": {
+     "apd_all": 0.06460729980468749,
+     "bi": 0.0,
+     "bi_thresholds": 2,
+     "bi@0.05": 0.0
+    },
+    "Lite_release_recognition_BirdHouseToy_seq033_61283": {
+     "apd_all": 0.42185607910156253,
+     "bi": 0.00023408239700374532,
+     "bi_thresholds": 2,
+     "bi@0.05": 0.0
+    },
+    "Lite_release_recognition_BlackCeramicDishSmall_seq031_61283": {
+     "apd_all": 0.6085999755859375,
+     "bi": 0.0,
+     "bi_thresholds": 2,
+     "bi@0.05": 0.0
+    },
+    "Lite_release_recognition_BlackCeramicDishSmall_seq034_61283": {
+     "apd_all": 0.4811124267578125,
+     "bi": 0.3661242603550296,
+     "bi_thresholds": 2,
+     "bi@0.05": 0.0
+    },
+    "Lite_release_recognition_BookDeepLearning_seq031_61283": {
+     "apd_all": 0.3426488037109375,
+     "bi": 0.0,
+     "bi_thresholds": 1,
+     "bi@0.05": 0.0
+    },
+    "Lite_release_recognition_ChoppingBoard_seq033_61283": {
+     "apd_all": 0.5936171874999999,
+     "apd_hard_ge5cm": 0.07824456521739132,
+     "apd_hard_ge5cm@0.05": 0.001065217391304348,
+     "bi": 0.0,
+     "bi_thresholds": 1,
+     "bi@0.05": 0.0
+    },
+    "Lite_release_recognition_WoodenFork_seq030_61283": {
+     "apd_all": 0.58672705078125,
+     "bi": 0.0,
+     "bi_thresholds": 3,
+     "bi@0.05": 0.0
+    }
+   },
+   "P4D chunk-and-chain": {
+    "Apartment_release_clean_seq137_M1292": {
+     "apd_all": 0.09752783203125001,
+     "bi": 0.08066938425230637,
+     "bi_thresholds": 1,
+     "bi@0.05": 0.03279445727482679
+    },
+    "Apartment_release_multiskeleton_party_seq127_71292": {
+     "apd_all": 0.032146484375,
+     "bi": 0.07692307692307693,
+     "bi_thresholds": 2,
+     "bi@0.05": 0.0
+    },
+    "Apartment_release_multiuser_cook_seq116_M1292": {
+     "apd_all": 0.034715087890625,
+     "bi": 0.0,
+     "bi_thresholds": 1,
+     "bi@0.05": 0.0
+    },
+    "Apartment_release_multiuser_cook_seq118_M1292": {
+     "apd_all": 0.0002811279296875,
+     "bi": 0.0,
+     "bi_thresholds": 3,
+     "bi@0.05": 0.0
+    },
+    "Apartment_release_multiuser_cook_seq141_M1292": {
+     "apd_all": 0.082302978515625,
+     "bi": 0.0,
+     "bi_thresholds": 1,
+     "bi@0.05": 0.0
+    },
+    "Apartment_release_multiuser_cook_seq150_M1292": {
+     "apd_all": 0.0072608642578125,
+     "bi": 0.0,
+     "bi_thresholds": 2,
+     "bi@0.05": 0.0
+    },
+    "Apartment_release_multiuser_meal_seq135_M1292": {
+     "apd_all": 0.0386798095703125,
+     "bi": 0.3268965063057723,
+     "bi_thresholds": 2,
+     "bi@0.05": 0.003376002250668167
+    },
+    "Apartment_release_multiuser_meal_seq138_M1292": {
+     "apd_all": 0.0766485595703125,
+     "apd_hard_ge5cm": 0.2018105769230769,
+     "apd_hard_ge5cm@0.05": 0.0019384615384615384,
+     "bi": 0.07666495613858457,
+     "bi_thresholds": 3,
+     "bi@0.05": 0.0049925285825157244
+    },
+    "Apartment_release_multiuser_party_seq135_M1292": {
+     "apd_all": 0.09867175292968751,
+     "bi": 0.08711414213926777,
+     "bi_thresholds": 2,
+     "bi@0.05": 0.0013884756520876724
+    },
+    "Apartment_release_multiuser_party_seq149_M1292": {
+     "apd_all": 0.0303341064453125,
+     "bi": 0.0,
+     "bi_thresholds": 1,
+     "bi@0.05": 0.0
+    },
+    "Apartment_release_recognition_seq133_M1292": {
+     "apd_all": 0.0113245849609375,
+     "bi": 0.0,
+     "bi_thresholds": 1,
+     "bi@0.05": 0.0
+    },
+    "Apartment_release_recognition_seq140_M1292": {
+     "apd_all": 0.06685693359375,
+     "bi": 0.0,
+     "bi_thresholds": 2,
+     "bi@0.05": 0.0
+    },
+    "Apartment_release_work_seq109_M1292": {
+     "apd_all": 0.002643798828125,
+     "bi": 0.0,
+     "bi_thresholds": 1,
+     "bi@0.05": 0.0
+    },
+    "Apartment_release_work_skeleton_seq131_M1292": {
+     "apd_all": 0.063940673828125,
+     "bi": 0.0,
+     "bi_thresholds": 2,
+     "bi@0.05": 0.0
+    },
+    "Lite_release_recognition_BirdHouseToy_seq033_61283": {
+     "apd_all": 0.1894730224609375,
+     "bi": 0.511367093653941,
+     "bi_thresholds": 2,
+     "bi@0.05": 0.004113605531486587
+    },
+    "Lite_release_recognition_BlackCeramicDishSmall_seq031_61283": {
+     "apd_all": 0.23125439453125,
+     "bi": 0.3951734539969834,
+     "bi_thresholds": 2,
+     "bi@0.05": 0.0
+    },
+    "Lite_release_recognition_BlackCeramicDishSmall_seq034_61283": {
+     "apd_all": 0.09887561035156249,
+     "bi": 0.3668639053254438,
+     "bi_thresholds": 2,
+     "bi@0.05": 0.0
+    },
+    "Lite_release_recognition_BookDeepLearning_seq031_61283": {
+     "apd_all": 0.137675048828125,
+     "bi": 0.0,
+     "bi_thresholds": 1,
+     "bi@0.05": 0.0006227134739627928
+    },
+    "Lite_release_recognition_ChoppingBoard_seq033_61283": {
+     "apd_all": 0.2694005126953125,
+     "apd_hard_ge5cm": 0.2992065217391304,
+     "apd_hard_ge5cm@0.05": 0.0004347826086956522,
+     "bi": 0.028035435122459613,
+     "bi_thresholds": 1,
+     "bi@0.05": 0.0009787129924149743
+    },
+    "Lite_release_recognition_WoodenFork_seq030_61283": {
+     "apd_all": 0.25883178710937504,
+     "bi": 0.0,
+     "bi_thresholds": 3,
+     "bi@0.05": 0.0
+    }
+   }
+  }
+ }
+}

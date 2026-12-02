@@ -1,0 +1,15 @@
+# Large or generated files: never committed. Anchored to the repository root on purpose
+# (an unanchored "data/" would also hide ff3d/data/ and scripts/data/).
+/work/
+/data/
+/checkpoints/
+/runs/
+/logs/
+/site/dist/
+/site/home/data/
+/.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+.ruff_cache/
+.DS_Store

@@ -1,0 +1,31 @@
+{
+ "subsets": {
+  "pstudio_mini": {
+   "APD": 72.32,
+   "lowest_published": 49.93,
+   "n_seq": 50,
+   "n_gt": 50
+  },
+  "po_mini": {
+   "APD": 69.23,
+   "lowest_published": 53.45,
+   "n_seq": 50,
+   "n_gt": 50
+  },
+  "ds_mini": {
+   "APD": 65.68,
+   "lowest_published": 54.34,
+   "n_seq": 50,
+   "n_gt": 50
+  },
+  "adt_mini": {
+   "APD": 91.76,
+   "lowest_published": 69.39,
+   "n_seq": 49,
+   "n_gt": 50
+  }
+ },
+ "n_more_than_5_below": 0,
+ "nonfinite": 0,
+ "pass": true
+}

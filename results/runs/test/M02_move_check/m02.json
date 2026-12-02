@@ -1,0 +1,175 @@
+{
+ "pass": false,
+ "models": {
+  "uq": [
+   {
+    "seq": "basketball_1",
+    "same_queries": true,
+    "max_abs_traj_diff": 0.0,
+    "APD_new": 0.7689019607843137,
+    "APD_logged": 0.7689019607843137,
+    "pass": true
+   },
+   {
+    "seq": "basketball_11",
+    "same_queries": true,
+    "max_abs_traj_diff": 0.0,
+    "APD_new": 0.8225675675675677,
+    "APD_logged": 0.8225675675675677,
+    "pass": true
+   },
+   {
+    "seq": "basketball_12",
+    "same_queries": true,
+    "max_abs_traj_diff": 0.0,
+    "APD_new": 0.8409074074074074,
+    "APD_logged": 0.8409074074074074,
+    "pass": true
+   },
+   {
+    "seq": "basketball_13",
+    "same_queries": true,
+    "max_abs_traj_diff": 0.0,
+    "APD_new": 0.8072,
+    "APD_logged": 0.8072,
+    "pass": true
+   }
+  ],
+  "od": [
+   {
+    "seq": "basketball_1",
+    "same_queries": true,
+    "max_abs_traj_diff": 0.026964664459228516,
+    "APD_new": 0.8327549019607843,
+    "APD_logged": 0.8325098039215686,
+    "pass": true
+   },
+   {
+    "seq": "basketball_11",
+    "same_queries": true,
+    "max_abs_traj_diff": 0.03913608193397522,
+    "APD_new": 0.4847972972972973,
+    "APD_logged": 0.48083333333333333,
+    "pass": false
+   },
+   {
+    "seq": "basketball_12",
+    "same_queries": true,
+    "max_abs_traj_diff": 0.04790854454040527,
+    "APD_new": 0.6441851851851852,
+    "APD_logged": 0.6447777777777778,
+    "pass": true
+   },
+   {
+    "seq": "basketball_13",
+    "same_queries": true,
+    "max_abs_traj_diff": 0.07982408627867699,
+    "APD_new": 0.53015,
+    "APD_logged": 0.5267166666666667,
+    "pass": false
+   }
+  ],
+  "p4d": [
+   {
+    "seq": "basketball_1",
+    "same_queries": true,
+    "max_abs_traj_diff": 0.0708627961575985,
+    "APD_new": 0.678843137254902,
+    "APD_logged": 0.6789803921568628,
+    "pass": true
+   },
+   {
+    "seq": "basketball_11",
+    "same_queries": true,
+    "max_abs_traj_diff": 0.3748655319213867,
+    "APD_new": 0.5773648648648648,
+    "APD_logged": 0.5768468468468468,
+    "pass": true
+   },
+   {
+    "seq": "basketball_12",
+    "same_queries": true,
+    "max_abs_traj_diff": 0.017523671500384808,
+    "APD_new": 0.7689259259259259,
+    "APD_logged": 0.7699814814814814,
+    "pass": true
+   },
+   {
+    "seq": "basketball_13",
+    "same_queries": true,
+    "max_abs_traj_diff": 0.04544587433338165,
+    "APD_new": 0.7651833333333333,
+    "APD_logged": 0.7626000000000001,
+    "pass": false
+   }
+  ],
+  "arc": [
+   {
+    "seq": "basketball_1",
+    "same_queries": true,
+    "max_abs_traj_diff": 0.0011161863803863525,
+    "APD_new": 0.48936274509803923,
+    "APD_logged": 0.48897058823529416,
+    "pass": true
+   },
+   {
+    "seq": "basketball_11",
+    "same_queries": true,
+    "max_abs_traj_diff": 0.0008710622787475586,
+    "APD_new": 0.6968918918918918,
+    "APD_logged": 0.695518018018018,
+    "pass": true
+   },
+   {
+    "seq": "basketball_12",
+    "same_queries": true,
+    "max_abs_traj_diff": 0.0014341473579406738,
+    "APD_new": 0.45375925925925925,
+    "APD_logged": 0.45301851851851854,
+    "pass": true
+   },
+   {
+    "seq": "basketball_13",
+    "same_queries": true,
+    "max_abs_traj_diff": 0.0009694695472717285,
+    "APD_new": 0.6162333333333333,
+    "APD_logged": 0.6165333333333334,
+    "pass": true
+   }
+  ],
+  "st2": [
+   {
+    "seq": "basketball_1",
+    "same_queries": true,
+    "max_abs_traj_diff": 0.3357582092285156,
+    "APD_new": 0.615,
+    "APD_logged": 0.6144705882352941,
+    "pass": true
+   },
+   {
+    "seq": "basketball_11",
+    "same_queries": true,
+    "max_abs_traj_diff": 0.23426586389541626,
+    "APD_new": 0.49504504504504504,
+    "APD_logged": 0.4747297297297297,
+    "pass": false
+   },
+   {
+    "seq": "basketball_12",
+    "same_queries": true,
+    "max_abs_traj_diff": 0.38310346007347107,
+    "APD_new": 0.6497037037037037,
+    "APD_logged": 0.6391111111111111,
+    "pass": false
+   },
+   {
+    "seq": "basketball_13",
+    "same_queries": true,
+    "max_abs_traj_diff": 0.06922665983438492,
+    "APD_new": 0.55955,
+    "APD_logged": 0.5658666666666667,
+    "pass": false
+   }
+  ]
+ }
+}

@@ -1,0 +1,173 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>MemWin: online 4D tracking on long videos</title>
+<meta name="description" content="MemWin: training-free online inference for feed-forward 4D models on long videos, and what benchmarks miss. Code, logged metrics and the full results table.">
+<meta property="og:title" content="MemWin: online 4D tracking on long videos">
+<meta property="og:description" content="Training-free online inference for feed-forward 4D models. {{higher}} of {{pairs}} comparisons against the official long-video modes improve.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="{{site_url}}">
+<link rel="canonical" href="{{site_url}}">
+<link rel="stylesheet" href="tokens.css">
+<link rel="stylesheet" href="style.css">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "SoftwareSourceCode",
+  "name": "MemWin",
+  "codeRepository": "{{repo_url}}",
+  "description": "Training-free online inference for feed-forward 4D models on long videos.",
+  "author": "{{authors}}"
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "ScholarlyArticle",
+  "name": "{{title}}",
+  "author": "{{authors}}",
+  "datePublished": "{{year}}",
+  "url": "{{site_url}}"
+}
+</script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="top">
+  <div class="wrap">
+    <a class="brand" href="#top">MemWin</a>
+    <nav aria-label="Sections">
+      <a href="#method">Method</a><a href="#start">Start</a><a href="#results">Results</a><a href="#evidence">Evidence</a><a href="#cite">Cite</a><a href="{{repo_url}}">GitHub</a>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+<section class="hero" id="top" style="border-top:0">
+  <div class="wrap">
+    <p class="eyebrow">Manuscript &middot; {{year}}</p>
+    <h1>MemWin keeps feed-forward 4D tracking accurate on videos up to 2000 frames, without retraining</h1>
+    <p class="lead">A training-free online inference scheme for feed-forward 4D models. Each window keeps the query frame and a memory of keyframes spread over the past, so every track keeps its identity and all predictions share one scale.</p>
+    <div class="btns">
+      <a class="btn primary" href="{{repo_url}}">Code on GitHub</a>
+      <a class="btn ghost" href="#start">Quick start</a>
+      <a class="btn ghost" href="#cite">Cite</a>
+    </div>
+    <div class="pillars">
+      <div class="pillar">
+        <div class="num">{{higher}} of {{pairs}}</div>
+        <p>comparisons in which MemWin beats the official long-video mode of its model (OpenD4RT or Point4D) on the same test set.</p>
+      </div>
+      <div class="pillar">
+        <div class="num">+{{top_gain}} APD</div>
+        <p>largest gain: {{top_model}} on {{top_set}}, from {{top_official}} to {{top_memwin}} APD on 2000-frame sequences.</p>
+      </div>
+      <div class="pillar">
+        <div class="num">{{low_gain}} APD</div>
+        <p>lowest gain: {{low_model}} on {{low_set}}, where MemWin is effectively level with the official mode. Reported as it is, in the table below.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="method">
+  <div class="wrap two">
+    <div>
+      <h2>Each window keeps the query frame, so no track is handed over and all predictions share one scale</h2>
+      <p class="lead">Long-video modes of feed-forward 4D models either encode the video in chunks, each predicting at its own scale, or hand tracks from chunk to chunk. Both break point tracking: a track loses its identity, and the scale drifts.</p>
+      <p>MemWin uses sliding windows. Every window contains the query frame and a memory of keyframes spread over the whole past, and it is registered to one scale through the query frame. It needs no retraining and plugs into four 4D models (UniQuery4R, OpenD4RT, 4RC and Point4D).</p>
+    </div>
+    <figure class="card">
+      <svg viewBox="0 0 640 210" role="img" aria-labelledby="fig1t fig1d" width="100%">
+        <title id="fig1t">Memory windows over the video</title>
+        <desc id="fig1d">A timeline of video frames. The query frame sits at the start. Keyframes are spread over the past. The current window is the most recent span, and all windows share one scale set by the query frame.</desc>
+        <line x1="40" y1="130" x2="600" y2="130" stroke="currentColor" stroke-opacity=".35" stroke-width="2"/>
+        <text x="600" y="152" text-anchor="end" font-size="13" fill="currentColor" fill-opacity=".6">time &rarr;</text>
+        <circle cx="40" cy="130" r="11" fill="#1f5fa8"/>
+        <text x="40" y="60" text-anchor="middle" font-size="13" fill="currentColor">query frame</text>
+        <line x1="40" y1="70" x2="40" y2="116" stroke="currentColor" stroke-opacity=".4"/>
+        <g fill="#c79a1e">
+          <rect x="128" y="116" width="10" height="28" rx="2"/>
+          <rect x="196" y="116" width="10" height="28" rx="2"/>
+          <rect x="264" y="116" width="10" height="28" rx="2"/>
+          <rect x="332" y="116" width="10" height="28" rx="2"/>
+          <rect x="400" y="116" width="10" height="28" rx="2"/>
+        </g>
+        <text x="264" y="176" text-anchor="middle" font-size="13" fill="currentColor">memory keyframes, spread over the past</text>
+        <rect x="452" y="96" width="148" height="68" rx="8" fill="none" stroke="#1f5fa8" stroke-width="2.5"/>
+        <text x="526" y="80" text-anchor="middle" font-size="13" fill="currentColor">current window</text>
+        <text x="526" y="190" text-anchor="middle" font-size="13" fill="currentColor">one scale, set by the query frame</text>
+      </svg>
+      <figcaption>Schematic of one window. The query frame and the keyframe memory are re-used by every window; the figure is not to scale.</figcaption>
+    </figure>
+  </div>
+</section>
+
+<section id="start">
+  <div class="wrap two">
+    <div>
+      <h2>The results table can be rebuilt from the logged metrics, without a GPU</h2>
+      <p class="lead">Every number in the results table is read from the metrics logged by each run. Regenerating the predictions needs a GPU and the public data and weights; the steps for that are in <code>docs/reproduce.md</code>.</p>
+      <p class="note">For your agent: run <code>python scripts/make_results.py</code> and confirm that <code>git status</code> shows no change to <code>results/main_table.json</code>.</p>
+    </div>
+    <div class="term" aria-label="Quick start commands">
+<button class="copy" type="button" data-copy="qs">copy</button>
+<pre id="qs" style="margin:0;white-space:pre-wrap"><span class="c"># CPU only; the uv environment is Linux-only (see pyproject.toml)</span>
+git clone {{repo_url}} && cd {{repo_name}}
+uv sync --frozen --extra dev
+uv run --frozen python scripts/make_results.py   # rebuild the table from the logged metrics
+uv run --frozen python -m pytest -q              # tests, including table &lt;-&gt; logs
+uv run --frozen python scripts/smoke.py          # metric code on synthetic tracks</pre>
+    </div>
+  </div>
+</section>
+
+<section id="results">
+  <div class="wrap">
+    <h2>MemWin beats the official long-video mode of OpenD4RT and Point4D on {{higher}} of {{pairs}} comparisons, and the full table shows every strategy</h2>
+    <p class="lead">Test-set APD for every inference strategy we ran, higher is better. Shaded rows are MemWin. Bold marks the better of MemWin and the official mode for each model on each set. Online rows (&check;) use only past frames; the other strategies need the whole video, so they are offline baselines.</p>
+    {{table}}
+    <p class="note">UQ = UniQuery4R, OD = OpenD4RT, P4D = Point4D. * Pre-registered sets, never used before; all configurations fixed in advance. &dagger; OpenD4RT's 48-frame weights. OOM: out of memory on one 141&nbsp;GB GPU. n/r: not run, memory needed. &mdash;: not run or not exported. HOT3D-500 and HOT3D-1000 are reported for OpenD4RT and Point4D only. The uniform-K baselines are offline and score above MemWin on some sets; the table shows them as they are.</p>
+  </div>
+</section>
+
+<section id="evidence">
+  <div class="wrap">
+    <h2>Every claim on this page traces to a logged run in the repository</h2>
+    <ol class="findings">
+      <li><strong>The comparisons.</strong> {{pairs}} pairs (two models &times; {{all_sets}} test sets) are listed in <code>results/main_table.json</code> under <code>pairs</code>. {{higher}} favour MemWin and {{lower}} does not, with the lowest gain {{low_gain}} APD ({{low_model}}, {{low_set}}).</li>
+      <li><strong>The numbers.</strong> Each APD value is the <code>APD</code> in the logged <code>metrics_&lt;set&gt;.json</code> of the run named in <code>scripts/make_results.py</code>. A test fails if the table on disk differs from the one rebuilt from the logs.</li>
+      <li><strong>What is not in the repository.</strong> Predictions, per-run command lines, and the datasets and weights are not in the repository; <code>docs/reproduce.md</code> lists which of them are needed for each row.</li>
+    </ol>
+  </div>
+</section>
+
+<section id="release">
+  <div class="wrap">
+    <h2>The code, configurations, logged metrics and HOT3D-Long query indices are public; the model weights stay with their authors</h2>
+    <p class="lead">Each model's weights come from its original release, through the download scripts in the repository. The repository holds no dataset files; the HOT3D-Long query indices are derived from HOT3D (CC BY-SA).</p>
+  </div>
+</section>
+
+<section id="cite">
+  <div class="wrap">
+    <h2>Cite the manuscript</h2>
+    <div class="term" aria-label="BibTeX">
+<button class="copy" type="button" data-copy="bib">copy</button>
+<pre id="bib" style="margin:0;white-space:pre-wrap">{{bibtex}}</pre>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <span>{{title}} &middot; {{authors}}</span>
+    <span><a href="{{repo_url}}">Repository</a> &middot; Data from commit {{commit}}</span>
+  </div>
+</footer>
+<script src="app.js" defer></script>
+</body>
+</html>

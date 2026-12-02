@@ -1,0 +1,17 @@
+{
+ "variants": {
+  "off200": {
+   "completed": 16,
+   "clips": 16,
+   "mean_APD": 0.309972667059935,
+   "eligible": true
+  },
+  "online": {
+   "completed": 16,
+   "clips": 16,
+   "mean_APD": 0.24979952327796565,
+   "eligible": true
+  }
+ },
+ "selected": "off200"
+}

@@ -1,0 +1,113 @@
+{
+ "num_sequences": 50,
+ "breakdown": {
+  "reappear/gap1-8": {
+   "mean_EPE": 0.3680276533554881,
+   "count": 2107895
+  },
+  "reappear/gap24-48": {
+   "mean_EPE": 0.45712159085222187,
+   "count": 20615
+  },
+  "reappear/gap48-96": {
+   "mean_EPE": 0.41522150885588915,
+   "count": 831
+  },
+  "reappear/gap8-24": {
+   "mean_EPE": 0.4196431270139853,
+   "count": 191740
+  },
+  "state/occluded": {
+   "mean_EPE": 0.4056750911668449,
+   "count": 918331
+  },
+  "state/out_of_frame": {
+   "mean_EPE": 0.23523792837481178,
+   "count": 230099
+  },
+  "state/visible": {
+   "mean_EPE": 0.30694590526573406,
+   "count": 2273522
+  },
+  "time0/dynamic": {
+   "mean_EPE": 0.3399629821942804,
+   "count": 169230
+  },
+  "time0/static": {
+   "mean_EPE": 0.29758710108157027,
+   "count": 151578
+  },
+  "time1/dynamic": {
+   "mean_EPE": 0.34227412898807197,
+   "count": 169230
+  },
+  "time1/static": {
+   "mean_EPE": 0.2971619161674857,
+   "count": 151578
+  },
+  "time2/dynamic": {
+   "mean_EPE": 0.34767447117661954,
+   "count": 197435
+  },
+  "time2/static": {
+   "mean_EPE": 0.2974095682077767,
+   "count": 176841
+  },
+  "time3/dynamic": {
+   "mean_EPE": 0.3475617443959299,
+   "count": 169230
+  },
+  "time3/static": {
+   "mean_EPE": 0.2982340778237761,
+   "count": 151578
+  },
+  "time4/dynamic": {
+   "mean_EPE": 0.35251441929469346,
+   "count": 197435
+  },
+  "time4/static": {
+   "mean_EPE": 0.29953947886863247,
+   "count": 176841
+  },
+  "time5/dynamic": {
+   "mean_EPE": 0.3560387102337078,
+   "count": 169230
+  },
+  "time5/static": {
+   "mean_EPE": 0.30087474101909367,
+   "count": 151578
+  },
+  "time6/dynamic": {
+   "mean_EPE": 0.3607740564847227,
+   "count": 169230
+  },
+  "time6/static": {
+   "mean_EPE": 0.30165796532501027,
+   "count": 151578
+  },
+  "time7/dynamic": {
+   "mean_EPE": 0.3645345974737599,
+   "count": 197435
+  },
+  "time7/static": {
+   "mean_EPE": 0.30233683919321075,
+   "count": 176841
+  },
+  "time8/dynamic": {
+   "mean_EPE": 0.36290951006343347,
+   "count": 169230
+  },
+  "time8/static": {
+   "mean_EPE": 0.3038005240105062,
+   "count": 151578
+  },
+  "time9/dynamic": {
+   "mean_EPE": 0.36216752069041835,
+   "count": 197435
+  },
+  "time9/static": {
+   "mean_EPE": 0.3055876168440316,
+   "count": 176841
+  }
+ }
+}

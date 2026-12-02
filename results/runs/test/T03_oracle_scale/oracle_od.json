@@ -1,0 +1,83 @@
+{
+ "seg": 23,
+ "po_test500": {
+  "T01_od_memwin": {
+   "n": 13,
+   "APD": 0.519955303485577,
+   "EPE": 0.759093462110833,
+   "APD_oracle_seg_scale": 0.5225657301682692,
+   "EPE_oracle_seg_scale": 0.7556631437913178
+  },
+  "T01_od_official": {
+   "n": 13,
+   "APD": 0.3699930513822115,
+   "EPE": 1.1546430838995823,
+   "APD_oracle_seg_scale": 0.4324165790264423,
+   "EPE_oracle_seg_scale": 1.0294704860863413
+  }
+ },
+ "po_test1000": {
+  "T01_od_memwin": {
+   "n": 13,
+   "APD": 0.4827356520432692,
+   "EPE": 2.6621427642285664,
+   "APD_oracle_seg_scale": 0.497339599609375,
+   "EPE_oracle_seg_scale": 2.644203631922708
+  },
+  "T01_od_official": {
+   "n": 13,
+   "APD": 0.3238428297776442,
+   "EPE": 3.1455950282036462,
+   "APD_oracle_seg_scale": 0.3866203237680288,
+   "EPE_oracle_seg_scale": 3.016082922724536
+  }
+ },
+ "dr_test300": {
+  "T01_od_memwin": {
+   "n": 20,
+   "APD": 0.7467850748697915,
+   "EPE": 0.26162504599133435,
+   "APD_oracle_seg_scale": 0.7430738932291667,
+   "EPE_oracle_seg_scale": 0.26413601280067744
+  },
+  "T01_od_official": {
+   "n": 20,
+   "APD": 0.7135089925130209,
+   "EPE": 0.29046593778399465,
+   "APD_oracle_seg_scale": 0.7326602783203124,
+   "EPE_oracle_seg_scale": 0.27585194371163896
+  }
+ },
+ "adt300": {
+  "T01_od_memwin": {
+   "n": 49,
+   "APD": 0.5302938148002934,
+   "EPE": 0.8847362867520971,
+   "APD_oracle_seg_scale": 0.5677579999634754,
+   "EPE_oracle_seg_scale": 0.7590839414820452
+  },
+  "T01_od_official": {
+   "n": 49,
+   "APD": 0.34822322120658494,
+   "EPE": 1.0901212429530043,
+   "APD_oracle_seg_scale": 0.4847539095270127,
+   "EPE_oracle_seg_scale": 0.9123682717982096
+  }
+ },
+ "pstudio150": {
+  "T01_od_memwin": {
+   "n": 156,
+   "APD": 0.7829599452075541,
+   "EPE": 0.1865195154049953,
+   "APD_oracle_seg_scale": 0.8038427028171571,
+   "EPE_oracle_seg_scale": 0.17237977905319427
+  },
+  "T01_od_official": {
+   "n": 156,
+   "APD": 0.7540077212577466,
+   "EPE": 0.21064669137178704,
+   "APD_oracle_seg_scale": 0.7894340523130666,
+   "EPE_oracle_seg_scale": 0.18673582497784608
+  }
+ }
+}

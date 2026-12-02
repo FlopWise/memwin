@@ -1,0 +1,44 @@
+{
+ "adtlong1000": {
+  "gt": "data/adt_long/T1000",
+  "T": 1000,
+  "models": {
+   "UQ": {
+    "K": 64,
+    "runs": {
+     "uniform": "runs/test/T08_uq/uq_uniform64",
+     "windows": "runs/test/T08_uq/uq_memwin"
+    }
+   },
+   "OD": {
+    "K": 32,
+    "runs": {
+     "uniform": "runs/test/T08_od/od_uniform32",
+     "windows": "runs/test/T08_od/od_memwin",
+     "anchor": "runs/test/T08_od_official/od_official"
+    }
+   }
+  }
+ },
+ "adtlong2000": {
+  "gt": "data/adt_long/T2000",
+  "T": 2000,
+  "models": {
+   "UQ": {
+    "K": 64,
+    "runs": {
+     "uniform": "runs/test/T08_uq/uq_uniform64",
+     "windows": "runs/test/T08_uq/uq_memwin"
+    }
+   },
+   "OD": {
+    "K": 32,
+    "runs": {
+     "uniform": "runs/test/T08_od/od_uniform32",
+     "windows": "runs/test/T08_od/od_memwin",
+     "anchor": "runs/test/T08_od_official/od_official"
+    }
+   }
+  }
+ }
+}

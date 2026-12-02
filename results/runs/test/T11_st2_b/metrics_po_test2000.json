@@ -1,0 +1,23 @@
+{
+ "summary": {
+  "num_sequences": 0,
+  "num_gt_files": 7,
+  "scale_mode": "norm_ratio",
+  "EPE": NaN,
+  "APD": NaN,
+  "Survival": NaN,
+  "EPE_dyn": NaN,
+  "APD_dyn": NaN,
+  "Survival_dyn": NaN,
+  "mean_seconds": NaN,
+  "max_peak_mem_gb": NaN,
+  "n_nonfinite_pred": 0,
+  "EPE_visible": NaN,
+  "APD_visible": NaN,
+  "EPE_occluded": NaN,
+  "APD_occluded": NaN,
+  "EPE_out_of_frame": NaN,
+  "APD_out_of_frame": NaN
+ },
+ "per_sequence": {}
+}

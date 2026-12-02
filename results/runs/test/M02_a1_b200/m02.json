@@ -1,0 +1,73 @@
+{
+ "pass": true,
+ "models": {
+  "arc": [
+   {
+    "seq": "basketball_1",
+    "same_queries": true,
+    "max_abs_traj_diff": 0.0,
+    "APD_new": 0.48897058823529416,
+    "APD_logged": 0.48897058823529416,
+    "pass": true
+   },
+   {
+    "seq": "basketball_11",
+    "same_queries": true,
+    "max_abs_traj_diff": 0.0,
+    "APD_new": 0.695518018018018,
+    "APD_logged": 0.695518018018018,
+    "pass": true
+   },
+   {
+    "seq": "basketball_12",
+    "same_queries": true,
+    "max_abs_traj_diff": 0.0,
+    "APD_new": 0.45301851851851854,
+    "APD_logged": 0.45301851851851854,
+    "pass": true
+   },
+   {
+    "seq": "basketball_13",
+    "same_queries": true,
+    "max_abs_traj_diff": 0.0,
+    "APD_new": 0.6165333333333334,
+    "APD_logged": 0.6165333333333334,
+    "pass": true
+   }
+  ],
+  "st2": [
+   {
+    "seq": "basketball_1",
+    "same_queries": true,
+    "max_abs_traj_diff": 0.0,
+    "APD_new": 0.6144705882352941,
+    "APD_logged": 0.6144705882352941,
+    "pass": true
+   },
+   {
+    "seq": "basketball_11",
+    "same_queries": true,
+    "max_abs_traj_diff": 0.0,
+    "APD_new": 0.4747297297297297,
+    "APD_logged": 0.4747297297297297,
+    "pass": true
+   },
+   {
+    "seq": "basketball_12",
+    "same_queries": true,
+    "max_abs_traj_diff": 0.0,
+    "APD_new": 0.6391111111111111,
+    "APD_logged": 0.6391111111111111,
+    "pass": true
+   },
+   {
+    "seq": "basketball_13",
+    "same_queries": true,
+    "max_abs_traj_diff": 0.0,
+    "APD_new": 0.5658666666666667,
+    "APD_logged": 0.5658666666666667,
+    "pass": true
+   }
+  ]
+ }
+}

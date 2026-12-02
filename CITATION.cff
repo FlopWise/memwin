@@ -1,0 +1,10 @@
+cff-version: 1.2.0
+message: "If you use MemWin, please cite the manuscript."
+type: article
+title: "MemWin: Training-Free Online Inference for Feed-Forward 4D Models on Long Videos, and What Benchmarks Miss"
+authors:
+  - family-names: Li
+    given-names: Runguo
+    affiliation: University of Illinois Urbana-Champaign
+year: 2026
+version: 0.1.0

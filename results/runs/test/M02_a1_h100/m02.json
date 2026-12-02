@@ -1,0 +1,39 @@
+{
+ "pass": true,
+ "models": {
+  "p4d": [
+   {
+    "seq": "basketball_1",
+    "same_queries": true,
+    "max_abs_traj_diff": 0.0,
+    "APD_new": 0.6789803921568628,
+    "APD_logged": 0.6789803921568628,
+    "pass": true
+   },
+   {
+    "seq": "basketball_11",
+    "same_queries": true,
+    "max_abs_traj_diff": 0.0,
+    "APD_new": 0.5768468468468468,
+    "APD_logged": 0.5768468468468468,
+    "pass": true
+   },
+   {
+    "seq": "basketball_12",
+    "same_queries": true,
+    "max_abs_traj_diff": 0.0,
+    "APD_new": 0.7699814814814814,
+    "APD_logged": 0.7699814814814814,
+    "pass": true
+   },
+   {
+    "seq": "basketball_13",
+    "same_queries": true,
+    "max_abs_traj_diff": 0.0,
+    "APD_new": 0.7626000000000001,
+    "APD_logged": 0.7626000000000001,
+    "pass": true
+   }
+  ]
+ }
+}

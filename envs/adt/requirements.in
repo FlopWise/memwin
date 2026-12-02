@@ -1,0 +1,9 @@
+# CPU-only environment for building ADT long clips (T08); separate from the root .venv.
+projectaria-tools==2.3.0
+numpy<2.3
+scipy
+opencv-python-headless
+pillow
+tqdm
+pytest
+trimesh

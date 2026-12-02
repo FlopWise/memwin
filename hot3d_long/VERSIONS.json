@@ -1,0 +1,15 @@
+{
+ "python": "3.11.17",
+ "build": {
+  "numpy": "2.2.6",
+  "opencv-python-headless": "5.0.0.93",
+  "projectaria-tools": "2.3.0",
+  "scipy": "1.17.1",
+  "trimesh": "5.2.0"
+ },
+ "score": {
+  "numpy": "2.2.6",
+  "opencv-python-headless": "5.0.0.93",
+  "scipy": "1.17.1"
+ }
+}

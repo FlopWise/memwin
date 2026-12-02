@@ -1,0 +1,17 @@
+{
+ "apd_diff_memwin_minus_chunk": {
+  "n": 15,
+  "mean_diff": 0.17231154441735935,
+  "ci95": [
+   0.09028475138346356,
+   0.2677687265662464
+  ],
+  "frac_seq_a_better": 0.9333333333333333
+ },
+ "seconds_per_clip": {
+  "memwin": 144.84930464426677,
+  "chunk": 148.4030855814616
+ },
+ "gate": "diff >= -0.012",
+ "gate_pass": true
+}
