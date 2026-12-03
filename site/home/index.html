@@ -19,7 +19,7 @@
   "name": "MemWin",
   "codeRepository": "{{repo_url}}",
   "description": "Training-free online inference for feed-forward 4D models on long videos.",
-  "author": "{{authors}}"
+  "author": {{authors_jsonld}}
 }
 </script>
 <script type="application/ld+json">
@@ -27,7 +27,7 @@
   "@context": "https://schema.org",
   "@type": "ScholarlyArticle",
   "name": "{{title}}",
-  "author": "{{authors}}",
+  "author": {{authors_jsonld}},
   "datePublished": "{{year}}",
   "url": "{{site_url}}"
 }
@@ -49,6 +49,9 @@
   <div class="wrap">
     <p class="eyebrow">Manuscript &middot; {{year}}</p>
     <h1>MemWin keeps feed-forward 4D tracking accurate on videos up to 2000 frames, without retraining</h1>
+    <p class="authors">{{author_line}}</p>
+    {{affiliations}}
+    {{correspondence}}
     <p class="lead">A training-free online inference scheme for feed-forward 4D models. Each window keeps the query frame and a memory of keyframes spread over the past, so every track keeps its identity and all predictions share one scale.</p>
     <div class="btns">
       <a class="btn primary" href="{{repo_url}}">Code on GitHub</a>

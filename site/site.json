@@ -1,5 +1,7 @@
 {
   "repo_url": "https://github.com/FlopWise/memwin",
   "site_url": "https://flopwise.github.io/memwin/",
-  "repo_name": "memwin"
+  "repo_name": "memwin",
+  "corresponding_author": "Runguo Li",
+  "corresponding_email": "runguol2@illinois.edu"
 }

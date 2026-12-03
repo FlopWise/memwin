@@ -1,8 +1,10 @@
 #!/usr/bin/env python3
 """Fill the page from the repository's data. Standard library only.
 
-Inputs : results/main_table.json (written by scripts/make_results.py), CITATION.cff, site/site.json (links).
-Output : site/dist/index.html, with every {{token}} replaced. The table is written as HTML, so the page reads without JS.
+Inputs : results/main_table.json (written by scripts/make_results.py), CITATION.cff (authors, affiliations),
+         site/site.json (links, corresponding author).
+Output : site/dist/index.html, with every {{token}} replaced. The table and the author block are written as HTML,
+         so the page reads without JavaScript.
 
 Every number on the page comes from the first input; nothing is typed by hand. The build fails on an unknown token.
 """
@@ -22,7 +24,7 @@ MISSING = {"oom": "OOM", "not_run_memory": "n/r", "not_run": "&mdash;", "not_exp
 
 
 def load_citation(path: Path) -> dict:
-    """Reader for the flat fields of CITATION.cff that the page uses (no YAML dependency)."""
+    """Reader for the fields of CITATION.cff that the page uses (no YAML dependency)."""
     text = path.read_text(encoding="utf-8")
 
     def field(key: str) -> str:
@@ -31,17 +33,64 @@ def load_citation(path: Path) -> dict:
 
     authors = []
     for block in re.findall(r"^  - family-names:.*\n(?:    .*\n)*", text, re.M):
-        fam = re.search(r"family-names:\s*(.+)", block).group(1).strip("'\"")
-        giv = re.search(r"given-names:\s*(.+)", block).group(1).strip("'\"")
-        authors.append((giv, fam))
+        def get(key: str) -> str:
+            m = re.search(rf"{key}:\s*(.+)", block)
+            return m.group(1).strip().strip("'\"") if m else ""
+        authors.append({"given": get("given-names"), "family": get("family-names"),
+                        "affiliation": get("affiliation")})
     return {"title": field("title"), "year": field("year"), "version": field("version"), "authors": authors}
 
 
+def affiliation_index(authors: list) -> tuple:
+    """Numbers affiliations in order of first appearance, as in the arXiv PDF."""
+    order = []
+    for a in authors:
+        if a["affiliation"] not in order:
+            order.append(a["affiliation"])
+    return order, {aff: i + 1 for i, aff in enumerate(order)}
+
+
+def is_corresponding(a: dict, site: dict) -> bool:
+    return f"{a['given']} {a['family']}" == site.get("corresponding_author", "")
+
+
+def author_line(c: dict, site: dict) -> str:
+    """Names with affiliation numbers and the corresponding-author mark, in the arXiv order."""
+    _, num = affiliation_index(c["authors"])
+    parts = []
+    for a in c["authors"]:
+        sup = f"{num[a['affiliation']]}" + (",*" if is_corresponding(a, site) else "")
+        parts.append(f"{escape(a['given'])} {escape(a['family'])}<sup>{sup}</sup>")
+    return ", ".join(parts)
+
+
+def affiliation_list(c: dict) -> str:
+    order, _ = affiliation_index(c["authors"])
+    items = "".join(f"<li><sup>{i}</sup> {escape(aff)}</li>" for i, aff in enumerate(order, start=1))
+    return f'<ol class="affils" aria-label="Affiliations">{items}</ol>'
+
+
+def correspondence(site: dict) -> str:
+    name = escape(site.get("corresponding_author", ""))
+    mail = escape(site.get("corresponding_email", ""))
+    return f'<p class="corr"><sup>*</sup>Corresponding author: {name} &lt;{mail}&gt;</p>' if name else ""
+
+
+def author_names(c: dict) -> str:
+    return ", ".join(f"{a['given']} {a['family']}" for a in c["authors"])
+
+
 def bibtex(c: dict) -> str:
-    key = re.sub(r"\W", "", (c["authors"][0][1] if c["authors"] else "anon") + c["year"]) + "memwin"
-    names = " and ".join(f"{g} {f}" for g, f in c["authors"])
+    key = re.sub(r"\W", "", (c["authors"][0]["family"] if c["authors"] else "anon") + c["year"]) + "memwin"
+    names = " and ".join(f"{a['given']} {a['family']}" for a in c["authors"])
     return (f"@article{{{key},\n  title  = {{{c['title']}}},\n  author = {{{names}}},\n"
             f"  year   = {{{c['year']}}},\n  note   = {{Manuscript}}\n}}")
+
+
+def jsonld_authors(c: dict) -> str:
+    people = [{"@type": "Person", "name": f"{a['given']} {a['family']}",
+               "affiliation": {"@type": "Organization", "name": a["affiliation"]}} for a in c["authors"]]
+    return json.dumps(people, ensure_ascii=False)
 
 
 def table_html(d: dict) -> str:
@@ -99,7 +148,11 @@ def tokens(d: dict, c: dict, site: dict) -> dict:
         "low_gain": f"{low['gain']:+.4f}".replace("-", "&minus;"),
         "title": escape(c["title"]),
         "year": escape(c["year"]),
-        "authors": escape(", ".join(f"{g} {f}" for g, f in c["authors"])),
+        "authors": escape(author_names(c)),
+        "author_line": author_line(c, site),
+        "affiliations": affiliation_list(c),
+        "correspondence": correspondence(site),
+        "authors_jsonld": escape(jsonld_authors(c), quote=False),
         "bibtex": escape(bibtex(c)),
         "table": table_html(d),
         "commit": git_commit(),

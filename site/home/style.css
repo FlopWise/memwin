@@ -16,6 +16,13 @@ header.top nav a { color: var(--fg); text-decoration: none; }
 h1 { font-size: clamp(28px, 4.4vw, 44px); line-height: 1.15; margin: 0 0 var(--s-5); max-width: 22ch; letter-spacing: -.01em; }
 h2 { font-size: clamp(22px, 2.8vw, 30px); line-height: 1.25; margin: 0 0 var(--s-5); }
 .lead { font-size: 18px; color: var(--muted); max-width: 64ch; margin: 0 0 var(--s-6); }
+.authors { margin: 0 0 var(--s-3); font-size: 17px; line-height: 1.6; }
+.authors sup { font-size: 70%; }
+.affils { list-style: none; padding: 0; margin: 0 0 var(--s-2); font-size: 14px; color: var(--muted); columns: 2 260px; }
+.affils li { margin: 0 0 2px; }
+.affils sup { font-size: 70%; margin-right: 2px; }
+.corr { font-size: 14px; color: var(--muted); margin: 0 0 var(--s-6); }
+.corr sup { font-size: 70%; }
 .btns { display: flex; gap: var(--s-4); flex-wrap: wrap; margin-bottom: var(--s-8); }
 .btn { display: inline-block; padding: var(--s-3) var(--s-6); border-radius: 999px; border: 1px solid var(--acc); text-decoration: none; font-weight: 600; }
 .btn.primary { background: var(--acc); color: #fff; }

@@ -5,6 +5,24 @@ title: "MemWin: Training-Free Online Inference for Feed-Forward 4D Models on Lon
 authors:
   - family-names: Li
     given-names: Runguo
-    affiliation: University of Illinois Urbana-Champaign
+    affiliation: "University of Illinois at Urbana-Champaign (uiuc.edu) - US"
+  - family-names: Sheng
+    given-names: Xuhan
+    affiliation: "Institute of Science Tokyo (isct.ac.jp) - JP"
+  - family-names: Wang
+    given-names: Ruoyu
+    affiliation: "SUN YAT-SEN UNIVERSITY (mail.sysu.edu.cn) - CN"
+  - family-names: Lu
+    given-names: Dezhen
+    affiliation: "Eberhard-Karls-Universität Tübingen (uni-tuebingen.de) - DE"
+  - family-names: Liu
+    given-names: Ziyu
+    affiliation: "University of Pennsylvania (upenn.edu) - US"
+  - family-names: Wang
+    given-names: Lixu
+    affiliation: "The Chinese University of Hong Kong Shenzhen (cuhk.edu.cn) - CN"
+  - family-names: He
+    given-names: Hang
+    affiliation: "East China Normal University (ecnu.edu.cn) - CN"
 year: 2026
 version: 0.1.0

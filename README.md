@@ -68,7 +68,7 @@ commits by `scripts/setup_third_party.sh`, not copied into this repository.
 ```bibtex
 @article{Li2026memwin,
   title  = {MemWin: Training-Free Online Inference for Feed-Forward 4D Models on Long Videos, and What Benchmarks Miss},
-  author = {Runguo Li},
+  author = {Runguo Li and Xuhan Sheng and Ruoyu Wang and Dezhen Lu and Ziyu Liu and Lixu Wang and Hang He},
   year   = {2026},
   note   = {Manuscript}
 }
